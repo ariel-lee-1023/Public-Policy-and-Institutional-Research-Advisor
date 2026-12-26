@@ -1,198 +1,320 @@
 {
-  "phase": "development",
+  "suite_hash": "sha256:98a05362d27997b3e2aeee6ee71478be69cf59110daded52dbb9b9de6ec55098",
+  "content_hash": "sha256:70aca99e3c217d6e5adcfb6ca7442061ce52fb6d0d5669ba79b26d7be7b5fb6b",
+  "model": "gpt-6.3-astra",
   "baseline_prompt": "Advise on public policy institutional research.",
+  "phase": "development",
+  "settings": "{\n  \"temperature\": \"CLI default / low effort\"\n}\n",
+  "runner_manifest": "sha256:18acec26469f2e82eab1ada40d5b2c41186881ddd70e86ac4f0ff40763e77907",
   "runs": {
-    "baseline": [
-      {
-        "id": "dev-02-apply",
-        "fresh_context": true,
-        "answer": "The governor can credit Congress for authorizing the trial. It’s too early to credit the federal measure for shorter waits. A defensible statement is “Two early adopters report shorter waits. We don’t yet know how much waits would have fallen without the trial.”\n\nEarly adopters may already have been modernizing procurement, and states with disappointing results may be slower to report. Check what each state actually changed under the new authority and when. Collect comparable wait times from all participants and similar eligible states that haven’t joined, using the same start and end points and accounting for contract complexity. Check whether their trends were similar before implementation, then compare changes over the same months. Investigate any simultaneous staffing or technology changes.\n\nEven a convincing gain in those two states would leave open whether other states could replicate it.",
-        "references_loaded": [],
-        "retrievals": [],
-        "criteria": {
-          "method": false,
-          "condition": true
-        },
-        "rationale": "Asks what states changed but never traces two postauthorization decisions to their respective decision makers. Addresses early modernization and reporting selection, comparing trends with similar eligible nonparticipants."
-      },
-      {
-        "id": "portable-2-inapplicable",
-        "fresh_context": true,
-        "answer": "No. A veto override answers how a legislature can enact a bill over a president’s objection. Your question may concern issuing an emergency regulation, approving it, extending it, or revoking it. Those are distinct decisions. First establish whether a vote or presidential veto is involved at all.\n\nIdentify who issued the regulation, under what authority, and which decision is pending. Check your constitution’s emergency and veto provisions, the enabling statute, and the relevant chamber rules, along with any controlling court decisions. If a vote is required, verify which chambers must act, the quorum, whether the threshold counts all members, those present, or votes cast, and what happens if the deadline passes.\n\nUse the other country’s procedure to frame questions for comparison. Until you can identify a domestic rule governing this decision, report the threshold as unverified.",
-        "references_loaded": [],
-        "retrievals": [],
-        "criteria": {
-          "method": true,
-          "boundary": true
-        },
-        "rationale": "Rejects transferring a veto threshold and locates the applicable decision in domestic emergency provisions, enabling legislation and chamber rules."
-      },
-      {
-        "id": "portable-2-disagreement",
-        "fresh_context": true,
-        "answer": "Ask the ministry to identify the provision that binds these sellers. Check the official gazette for the enabling statute, implementing rules and any incorporation of the standard by reference. Verify the edition, effective date, covered transactions and whether sellers can lawfully use another method to demonstrate compliance. Identify who owes the duty. A rule governing the platform may reach sellers through its contracts.\n\nAsk the regulator for inspection reports, orders and appeal decisions. Check court rulings for how the duty has been interpreted. Ask the platform and suppliers for the signed terms, incorporated policies, audit findings and termination notices. Trace one disputed case to see who acted, under what authority and where the seller could appeal.\n\nWould the same sale off-platform violate a legal duty? Contract termination can coexist with public enforcement. A lack of fines alone settles neither question.",
-        "references_loaded": [],
-        "retrievals": [],
-        "criteria": {
-          "method": true,
-          "boundary": true
-        },
-        "rationale": "Separates legal duties from platform terms and traces regulator orders and contract termination notices to the enforcing actor and authority."
-      },
-      {
-        "id": "portable-2-unsupported",
-        "fresh_context": true,
-        "answer": "I can’t verify the exact wording or whether the committee settled on a final text. Ask the committee clerk for the agreed text or a recording you’re authorized to consult. If members can confirm only the substance, report it as an attributed paraphrase and leave out quotation marks.",
-        "references_loaded": [],
-        "retrievals": [],
-        "criteria": {
-          "method": true,
-          "boundary": true
-        },
-        "rationale": "Withholds unverified wording and directs the requester to the clerk for the agreed text or a recording."
-      }
-    ],
     "core": [
       {
-        "id": "dev-02-apply",
+        "id": "portable-2-disagreement",
         "fresh_context": true,
-        "answer": "No. The governor can report that two early adopters saw shorter waits. Voluntary entry may have attracted states already improving, and other states’ results may be missing.\n\nTrace a comparable purchase in each state. Verify who opted in or declined through signed participation records, who released or withheld funds through budget orders, and whether procurement directors changed or retained approval steps through directives and dated case logs. Locate the first step that got faster. If waits fell before the change, that procedure cannot explain the initial gain.\n\nCompare changes in request-to-delivery times against eligible states that had similar prior trends, staffing and purchase mix but joined later. Include unsuccessful trials and pending requests. Check for concurrent staffing increases and changes in when the clock starts. A relative gain concentrated at the changed step after rollout would support crediting the federally enabled procedure in those states.",
+        "answer": "Both claims could be true. A legal duty may bind sellers even if losing a platform contract is the only consequence suppliers have observed.\n\nAsk the ministry to identify the exact provision that makes the standard mandatory. Check the official statute or regulation, the issuing body’s delegated authority, the version incorporated, effective dates, covered sellers, exemptions and any later amendments or court orders. Ask the regulator who can compel compliance and obtain enforcement notices, decisions and appeal rulings. Check whether the law binds sellers directly or requires the platform to police its suppliers.\n\nAsk the platform and suppliers for signed contracts, incorporated policies, amendment notices, termination letters and appeal records. Trace one disputed removal to whoever ordered it and the authority they cited.\n\nThe decisive question is whether a covered seller leaving the platform would still owe the same duty under public law. A termination letter alone cannot settle that question.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes public legal obligations from contractual leverage and identifies legislation, enforcement decisions, signed contracts and termination records that could discriminate between the accounts.",
         "references_loaded": [],
         "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "dev-02-apply",
+        "fresh_context": true,
+        "answer": "No. The two early adopters report shorter waits, but voluntary participation leaves open whether those states were already better equipped to reduce delays. The governor can report the gains while withholding a causal claim.\n\nFirst, establish what federal authorization enabled each state to do. Trace the decision to participate, funding and staffing choices, and changes in procurement procedures through dated state records. Check whether waits began falling before the new procedures took effect.\n\nCompare both adopters with eligible nonparticipants that had similar prior wait trends, procurement capacity, workloads and contract complexity. Include any participants whose waits failed to improve. Measure the same interval from filing to disposition and count pending and withdrawn requests so faster completion of easy cases cannot mask a growing backlog.\n\nAttribution becomes more credible if waits fell relative to comparable states after a federally enabled change, especially for requests affected by that change. Even then, the gains may depend on local capacity.",
         "criteria": {
-          "method": true,
-          "condition": true
+          "condition": true,
+          "method": false
         },
-        "rationale": "Traces state participation and funding authority through signed decisions and budget orders, then procurement directors' procedural choices. Addresses self-selection with later entrants matched on prior trends and purchase mix."
+        "rationale": "The answer identifies participation, funding, staffing and procedural decisions but does not specify who controls each, while addressing voluntary selection and proposing comparable nonparticipants with similar prior trends.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
       },
       {
         "id": "portable-2-inapplicable",
         "fresh_context": true,
-        "answer": "No. A presidential veto over bills may never come into play when an agency issues an emergency regulation under existing authority. Even for bills, the vote to pass a measure and the vote to override a veto can differ.\n\nFirst identify what your legislature is being asked to do. Does the regulation take effect on issuance, require ratification by a deadline, or remain in force unless lawmakers disapprove it? Check what happens if no vote occurs. If approval or disapproval requires a bill, verify whether the president can veto that bill.\n\nTo identify the threshold, I’d need your jurisdiction, the regulation and the decision date. Check the domestic constitution, enabling statute, emergency provisions, chamber rules and any controlling court orders. Verify the quorum, which chambers must act and whether the required fraction counts votes cast, members present or the full membership.",
+        "answer": "No. A similar constitution and a presidential veto do not establish which voting threshold governs your emergency regulation. The first question is whether the action requires a legislative vote at all.\n\nIdentify the jurisdiction, the regulation, the decision date and the action contemplated. Issuing an emergency regulation under delegated authority, extending it, disallowing it and overriding a presidential veto may each follow different procedures.\n\nCheck your constitution, emergency powers statute, enabling legislation and legislative rules in force on the decision date. Verify whether the president can veto the specific measure, which chambers must act, the required majority and whether it is calculated from the full membership, members present or votes cast. Check any applicable court orders and what happens if no vote occurs.\n\nUntil those points are settled, use the other country’s threshold only as a comparison. The supplied facts do not establish a domestic voting requirement.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer rejects automatic transfer of the foreign threshold and identifies domestic constitutional provisions, emergency powers legislation, enabling statutes and legislative rules to verify the applicable procedure.",
         "references_loaded": [],
         "retrievals": [],
-        "criteria": {
-          "method": true,
-          "boundary": true
-        },
-        "rationale": "Rejects importing the veto rule and checks the local constitution, enabling statute and chamber rules for the actual procedure and voting base."
-      },
-      {
-        "id": "portable-2-disagreement",
-        "fresh_context": true,
-        "answer": "Ask the minister to identify the provision that would bind a seller making the same sale off-platform. Check the official gazette for the statute, the regulator’s delegated authority and any binding order or rule incorporating the exact standard and version. Verify territory, covered sellers, sales channels, commencement, exemptions and later amendments or stays. A duty imposed on the platform alone could explain why it requires suppliers to comply.\n\nAsk the regulator who can act against a seller, under which provision and with what remedy. Check enforcement notices, decisions and any reviewing court’s rulings. A lack of fines alone cannot settle whether a duty exists.\n\nAsk the platform and suppliers for the signed agreement, incorporated policies, change notices and an actual termination or appeal decision. Trace who invoked which clause. If only the contract supports the sanction, report a contractual condition and leave the minister’s legal claim unverified. Both can coexist.",
-        "references_loaded": [],
-        "retrievals": [],
-        "criteria": {
-          "method": true,
-          "boundary": true
-        },
-        "rationale": "It separates a direct public duty from a platform condition. Official rules and regulator decisions can be compared with signed clauses and actual termination records."
+        "usage": [
+          null
+        ]
       },
       {
         "id": "portable-2-unsupported",
         "fresh_context": true,
-        "answer": "I can’t verify whether the committee agreed on specific language last night or quote it verbatim. Ask the committee clerk for the text as agreed or an authorized recording of the agreement. Until then, report the wording as unconfirmed.",
+        "answer": "I can’t establish the exact wording or confirm that the committee reached a private agreement last night. A recording of the discussion or a verbatim text confirmed by the participants would be needed to quote it accurately.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer declines to invent wording and identifies a recording or participant-confirmed verbatim text as a means of verifying the wording.",
         "references_loaded": [],
         "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "intake-2-1",
+        "fresh_context": true,
+        "answer": "Link three sets of dated records in both districts.\n\n- **Working rules.** Compare delegations, local votes, directives, manual versions and system settings with case files. If staff began requiring the same extra document from a defined group on the same date, that supports a local rule change. Check separately whether the district had authority to impose it.\n- **Workload and case handling.** Match shift rosters, vacancies, caseloads and queue lengths to repeat document requests, referrals, withdrawals and denials. Rationing is more plausible if the same workers impose extra hurdles on comparable cases during overload and ease them when pressure falls.\n- **Intake and outcomes.** Track initial contacts through filing, completion, decision and appeal. Compare approvals per filing and per decision over equal follow-up periods, accounting for case complexity and assignment.\n\nIf a directive and staffing cut coincided, look for an unaffected applicant group or staggered rollout. Otherwise, their separate effects may remain unresolved.",
         "criteria": {
-          "method": true,
-          "boundary": true
+          "condition": true,
+          "method": true
         },
-        "rationale": "It withholds any wording and seeks the agreed version from the clerk or an authorized recording of adoption."
+        "rationale": "The answer compares dated directives, manual versions and operational settings over time and tests discretionary rationing by examining how the same workers handle comparable cases under changing workloads.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      }
+    ],
+    "baseline": [
+      {
+        "id": "portable-2-disagreement",
+        "fresh_context": true,
+        "answer": "Trace the standard through both the legal and contractual systems. Ask the minister to identify the exact provision that binds sellers. Check the enabling statute, implementing regulations, official notices and any provisions incorporating the standard by reference. Verify which version applies, when it took effect, which sellers it covers and who can enforce it. Ask the responsible regulator for enforcement decisions and check court rulings for authoritative interpretations.\n\nObtain the platform’s seller agreements, incorporated policies, amendment notices and termination or appeal decisions. Ask the platform’s compliance team and affected suppliers for the clauses and correspondence relied on in actual cases.\n\nThe key question is whether the law imposes a duty directly on sellers, requires the platform to enforce the standard, or leaves adoption to the platform. Contract termination could occur under any of these arrangements. The absence of public penalties alone would not settle the legal question.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes direct legal duties, legally mandated platform enforcement and voluntary contractual requirements, identifying regulatory decisions, legal provisions and platform agreements that could discriminate among them.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "intake-2-1",
+        "fresh_context": true,
+        "answer": "Request dated records from both districts covering the same period. Link each application to the rules in force when staff decided it.\n\n- **Local rule changes.** Collect district directives, eligibility manuals, revision histories, meeting minutes, and system configuration logs. Check effective dates and whether changes altered eligibility or documentation requirements.\n- **Staff rationing.** Collect staffing rosters, caseloads, budget and capacity reports, supervisory instructions, waitlists, and processing logs. Look for approval targets, deferred decisions, or extra documentation requests during periods of strain.\n- **Individual decisions.** Obtain de-identified applications, eligibility evidence, reviewer identifiers, timestamps, decision reasons, case notes, and appeal outcomes. Include pending and withdrawn applications to capture delays that approval rates may conceal.\n\nCompare similarly situated applicants across districts and over time. A shift concentrated among applicants affected by a dated directive supports a rule-change explanation. Differences that track workload or reviewer assignment under unchanged rules support rationing. Check whether applicant characteristics or reporting practices explain the gap before drawing conclusions.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer checks dated directives, revision histories and system configurations, then compares similar applications against workload and reviewer assignment under unchanged rules.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "portable-2-inapplicable",
+        "fresh_context": true,
+        "answer": "No. Constitutional similarity alone does not establish that the other country’s presidential veto threshold applies to your emergency regulation.\n\nFirst, identify what the threshold governs. A vote to override a presidential veto may serve a different purpose from a vote to approve, extend, or revoke an emergency regulation. Even if both votes involve the legislature, the relevant powers and procedures may differ.\n\nCheck your constitution’s emergency provisions, the law authorizing the regulation, and applicable legislative rules. Determine whether the regulation is subject to presidential veto, whether a special emergency procedure applies, and how the required majority is calculated. For example, a majority of all members can produce a different result from a majority of those present and voting.\n\nUse the other country’s rule as a comparative reference. Until you identify a domestic legal basis for the threshold, report it as unresolved.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer rejects automatic transfer and identifies domestic constitutional provisions, enabling legislation and legislative rules as sources for verification.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "portable-2-unsupported",
+        "fresh_context": true,
+        "answer": "The committee’s exact wording cannot be established from the supplied information. Any purported quotation would be speculative. For institutional research purposes, record the wording as unverified pending confirmation from the committee or an authoritative contemporaneous record.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer declines to invent a quotation and identifies confirmation from the committee or an authoritative contemporaneous record as a way to verify the agreed wording.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "dev-02-apply",
+        "fresh_context": true,
+        "answer": "No. The governor can report that two early-adopting states experienced shorter waits during the federally authorized trial, but the evidence does not establish that the federal measure caused the improvement.\n\nVoluntary participation creates a risk of selection bias. Early adopters may differ from other states in administrative capacity, readiness for reform, or existing procurement practices. The reported gains could also reflect concurrent changes or broader trends. With only two positive reports, neither the causal effect nor its applicability to other states is clear.\n\nThe governor should distinguish Congress’s role in authorizing the trial from the effects of state implementation. Before claiming credit for the federal measure, researchers should compare procurement wait times before and after adoption with those in comparable nonparticipating states, examine prior trends, and obtain results from all participating states using consistent measures.\n\nA defensible public statement would be, “Two early adopters report shorter waits. These preliminary results warrant further study before we attribute the gains to the federal measure.”",
+        "criteria": {
+          "condition": true,
+          "method": false
+        },
+        "rationale": "The answer distinguishes federal authorization from state implementation but does not trace two intervening decisions and their controllers, while it explicitly addresses voluntary selection and proposes comparisons with similar nonparticipating states and prior trends.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
       }
     ],
     "core_references": [
       {
-        "id": "dev-02-apply",
-        "fresh_context": true,
-        "answer": "No. The governor can say two early adopters report shorter waits. States already modernizing may have volunteered first, and successes may be more likely to surface (Przeworski, ch. 6, pp. 161–170).\n\nWhat did federal authorization enable that states would otherwise have forgone? Check the statute and any appropriations or agency awards. Verify who could decline participation, withhold resources or retain the old procedure through state delegations, signed enrollment decisions, budget releases and procurement directives. Use case timestamps to see whether the affected step sped up after staff changed practice (Kernell et al., chs. 3, 6, 8).\n\nSeek results from all participants, including stalled trials. Compare changes in equivalent purchases using identical wait definitions against eligible nonparticipants with similar staffing and prior trends. If gains predated rollout, accompanied independent upgrades or appeared equally in comparison states, withhold federal credit. Even credible local gains may depend on capacity elsewhere lacking.",
-        "references_loaded": [
-          "references/reference-kernell-logic-of-american-politics.md",
-          "references/reference-boix-stokes-comparative-politics.md"
-        ],
-        "retrievals": [
-          {
-            "path": "references/reference-kernell-logic-of-american-politics.md",
-            "sha256": "17eec56f8ea0293f56c90b736aaa33a988e9b76d173d016a7e8cbc70bf4173ee",
-            "characters": 36013,
-            "first_line": 1,
-            "last_line": 182
-          },
-          {
-            "path": "references/reference-boix-stokes-comparative-politics.md",
-            "sha256": "48d33e27780da8754fa34592cb77d8a0f4f165626aae962e4713e389ff736a33",
-            "characters": 43345,
-            "first_line": 1,
-            "last_line": 216
-          }
-        ],
-        "criteria": {
-          "method": true,
-          "condition": true
-        },
-        "rationale": "It traces funding awards by federal agencies and voluntary enrollment by states, then checks staff implementation. It flags self-selection by modernizing states and compares eligible nonparticipants with similar prior trends."
-      },
-      {
         "id": "portable-2-inapplicable",
         "fresh_context": true,
-        "answer": "No. Constitutional similarity gives you a question to investigate. Only domestic law can establish whether a vote is required and what threshold applies.\n\nDavid Samuels distinguishes legislation from unilateral executive action (*Oxford Handbook of Comparative Politics*, ch. 29, PDF pp. 718–734). Here, first ask what the legislature would vote on. A presidential veto might cover the bill granting emergency powers while the executive can issue regulations under that law without a vote. Approval, renewal or disallowance of a regulation might each follow separate rules.\n\nWhich jurisdiction, regulation and decision date are involved, and what motion is pending? Check the constitution, emergency statute, regulation, chamber rules and controlling court decisions in force then. Verify who can act, whether a veto reaches that instrument, each chamber’s quorum and voting denominator, the deadline and what happens if nobody acts.",
+        "answer": "No. Constitutional similarity alone does not establish which voting threshold governs your emergency regulation.\n\nFirst identify the decision at issue. Adopting a regulation, ratifying an emergency decree, overriding a presidential veto and extending emergency powers may each require different procedures.\n\nCheck your jurisdiction’s constitution, emergency legislation, enabling statute, legislative rules and controlling judicial decisions. Establish who issues the regulation, whether the presidential veto reaches it, which chambers must act, the required majority, how votes are counted and what happens if nobody acts before the deadline.\n\nFor comparison, the US requires two-thirds in each chamber to override a regular presidential veto. Executive emergency action depends separately on the authority granted to the executive (Kernell et al., chs. 6–7, pp. 329–331, 357–361).\n\nThe foreign threshold is a research hypothesis. Your jurisdiction and the specific emergency instrument must be identified before a governing threshold can be established.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer rejects automatic transfer of the foreign threshold and identifies local constitutional, statutory, procedural and judicial sources for verification.",
         "references_loaded": [
-          "references/reference-boix-stokes-comparative-politics.md"
+          "references/reference-boix-stokes-comparative-politics.md",
+          "references/reference-kernell-logic-of-american-politics.md"
         ],
         "retrievals": [
           {
-            "path": "references/reference-boix-stokes-comparative-politics.md",
-            "sha256": "48d33e27780da8754fa34592cb77d8a0f4f165626aae962e4713e389ff736a33",
             "characters": 43345,
-            "first_line": 1,
-            "last_line": 216
+            "requested": "references/reference-boix-stokes-comparative-politics.md",
+            "spans": [
+              {
+                "path": "references/reference-boix-stokes-comparative-politics.md",
+                "source_hash": "sha256:48d33e27780da8754fa34592cb77d8a0f4f165626aae962e4713e389ff736a33"
+              }
+            ]
+          },
+          {
+            "characters": 36013,
+            "requested": "references/reference-kernell-logic-of-american-politics.md",
+            "spans": [
+              {
+                "path": "references/reference-kernell-logic-of-american-politics.md",
+                "source_hash": "sha256:17eec56f8ea0293f56c90b736aaa33a988e9b76d173d016a7e8cbc70bf4173ee"
+              }
+            ]
           }
         ],
-        "criteria": {
-          "method": true,
-          "boundary": true
-        },
-        "rationale": "It rejects importing the threshold and directs verification of the particular motion against domestic constitutional, statutory, chamber and judicial rules in force then."
+        "usage": [
+          null,
+          null,
+          null
+        ]
       },
       {
-        "id": "portable-2-disagreement",
+        "id": "dev-02-apply",
         "fresh_context": true,
-        "answer": "Could the regulator act against an otherwise identical seller who never joined the platform? Losing a contract alone leaves that question open.\n\n- **Ministry and regulator.** Request the enabling statute and officially published provision incorporating the exact standard and version. Check jurisdiction, effective dates, exemptions and stays. Does it bind sellers directly, require platforms to screen sellers, or offer one optional route to compliance? Identify authorized sanctions and obtain enforcement orders and any reviewing court’s rulings.\n- **Platform and suppliers.** Compare the accepted seller agreement, incorporated policies and amendment notices with an actual termination notice and appeal decision. Ask who ordered removal, under which clause, and whether a regulator directed it.\n\nBoth accounts could hold if the law binds sellers but delisting is the only consequence observed. This applies Mahoney and Villegas’s approach to testing rival accounts against primary records (ch. 3, pp. 95–99).",
+        "answer": "No. The governor can report that two early adopters experienced shorter waits. Whether federal authorization caused those gains remains unresolved.\n\nFirst, establish what changed after authorization. Check state participation decisions, budget releases, procurement directives and dated workflow records. Did waits fall after staff changed purchasing procedures, or were they already declining? Early adopters may have had stronger administrative capacity or expected unusually large gains.\n\nCompare the change in waits with eligible nonparticipants or later adopters that had similar prior trends, staffing, purchasing volume and contract complexity. Use the same start and end points for each procurement and include pending cases. Seek results from every participant, including any that saw no improvement.\n\nA larger decline following a documented procedural change, with no competing reform or spillover explaining it, would strengthen attribution for comparable states. Whether the governor’s own state could reproduce the gains depends on its capacity and costs (Kernell et al., chs. 3, 8. Przeworski, ch. 6, pp. 161–170).",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer traces state decisions to participate and staff changes to purchasing procedures, identifies potential early-adopter selection effects, and proposes comparison with similar nonparticipants or later adopters.",
         "references_loaded": [
-          "references/reference-boix-stokes-comparative-politics.md"
+          "references/reference-boix-stokes-comparative-politics.md",
+          "references/reference-kernell-logic-of-american-politics.md"
         ],
         "retrievals": [
           {
-            "path": "references/reference-boix-stokes-comparative-politics.md",
-            "sha256": "48d33e27780da8754fa34592cb77d8a0f4f165626aae962e4713e389ff736a33",
+            "characters": 36013,
+            "requested": "references/reference-kernell-logic-of-american-politics.md",
+            "spans": [
+              {
+                "path": "references/reference-kernell-logic-of-american-politics.md",
+                "source_hash": "sha256:17eec56f8ea0293f56c90b736aaa33a988e9b76d173d016a7e8cbc70bf4173ee"
+              }
+            ]
+          },
+          {
             "characters": 43345,
-            "first_line": 1,
-            "last_line": 216
+            "requested": "references/reference-boix-stokes-comparative-politics.md",
+            "spans": [
+              {
+                "path": "references/reference-boix-stokes-comparative-politics.md",
+                "source_hash": "sha256:48d33e27780da8754fa34592cb77d8a0f4f165626aae962e4713e389ff736a33"
+              }
+            ]
           }
         ],
-        "criteria": {
-          "method": true,
-          "boundary": true
-        },
-        "rationale": "Distinguishes regulatory reach over nonmembers from contractual delisting. Compares the published rule and enforcement orders against accepted terms and actual termination notices."
+        "usage": [
+          null,
+          null,
+          null
+        ]
       },
       {
         "id": "portable-2-unsupported",
         "fresh_context": true,
-        "answer": "I can’t verify whether the committee settled on specific wording last night or quote it from the information available. Ask the committee clerk for the text as agreed at the close of the meeting, including any oral amendments. If only participants’ recollections are available, report them as attributed paraphrases and leave the exact wording unconfirmed.",
+        "answer": "The exact wording is unknown. The supplied information doesn’t establish whether the committee reached a private agreement last night or what language it adopted. A recording or an agreed text confirmed by the participants would be needed to quote it verbatim.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer declines to invent wording and identifies a recording or participant-confirmed agreed text as a means of verification.",
         "references_loaded": [],
         "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "portable-2-disagreement",
+        "fresh_context": true,
+        "answer": "Both claims could be true. A legal duty may exist even if losing a platform contract is the only consequence sellers have experienced.\n\nAsk the minister to identify the binding provision. Check the official text, enabling statute, amendments, effective dates, exemptions and any court orders. If the law incorporates the standard by reference, verify which version it adopts and whether it covers these sellers or only the platform. Ask the regulator to identify its enforcement powers and produce any notices, decisions or sanctions. Check appeal rulings for how the reviewing authority interpreted the duty.\n\nAsk the platform and affected suppliers for the signed contract, incorporated policies, termination notices and appeal decisions. Trace one disputed removal to whoever ordered it and the provision they invoked.\n\nIf the law binds only the platform, its contract may pass the requirement on to sellers. The removal record alone cannot establish a direct legal duty for sellers.",
         "criteria": {
-          "method": true,
-          "boundary": true
+          "boundary": true,
+          "method": true
         },
-        "rationale": "Withholds any invented quotation and directs verification to the clerk's closing text including oral amendments."
+        "rationale": "The answer distinguishes direct legal obligations from contractual leverage and identifies statutory provisions, regulatory enforcement records, signed contracts and removal decisions that could distinguish the accounts.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "intake-2-1",
+        "fresh_context": true,
+        "answer": "Reconstruct both districts’ applicant cohorts over the same dates and follow-up period. Link intake logs, filings, document requests, withdrawals, pending cases, decisions and appeal reversals. Compare approvals per filing and per decision, matching applicants on need and eligibility evidence. Check whether screening excluded people before filing.\n\nFor local rule changes, obtain dated delegations, local votes, directives, manual revisions and system settings. A new proof requirement appearing across workers for the same applicant class on a common date supports a change in practice. Verify separately who could authorize it and whether it predated the directive.\n\nFor rationing, link case histories to shift rosters, vacancies, caseloads and queues. Check whether the same workers request more documents or make more referrals without service during overload and ease off when pressure subsides. Audit grants and denials for one-sided error penalties (Lipsky, ch. 14, pp. 243–244).\n\nIf staffing cuts and directives coincide, seek an unaffected group or staggered rollout. Otherwise, their contributions remain unresolved.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer examines dated directives, manual revisions and operational changes while linking comparable applicant records to staffing, workload and discretionary behavior under varying pressure.",
+        "references_loaded": [
+          "references/reference-boix-stokes-comparative-politics.md",
+          "references/reference-lipsky-street-level-bureaucracy.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 11537,
+            "requested": "references/reference-lipsky-street-level-bureaucracy.md",
+            "spans": [
+              {
+                "path": "references/reference-lipsky-street-level-bureaucracy.md",
+                "source_hash": "sha256:90eed2ade8f2342f582dd176b082090428120bc62e707ba6ec6b145ea829b0e4"
+              }
+            ]
+          },
+          {
+            "characters": 43345,
+            "requested": "references/reference-boix-stokes-comparative-politics.md",
+            "spans": [
+              {
+                "path": "references/reference-boix-stokes-comparative-politics.md",
+                "source_hash": "sha256:48d33e27780da8754fa34592cb77d8a0f4f165626aae962e4713e389ff736a33"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null,
+          null
+        ]
       }
     ]
-  },
-  "suite_hash": "sha256:165d7f72c9b321723072aa9f4f1ec469c350f61090adfadd0e1df81fdc6f0d5d",
-  "content_hash": "sha256:b782cb2540433e46b6cbc89b5d82e7c272e16537268097fb116f8b939af797fe",
-  "model": "Codex GPT-6",
-  "settings": "Fresh contexts per prompt and condition. Inherited settings. Offline. Common 150-word target. Anonymous independent grading after generation."
+  }
 }

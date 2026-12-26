@@ -1,0 +1,183 @@
+{
+  "renderers": [
+    {
+      "versions": {
+        "mermaid": "13.0.0",
+        "playwright": "1.66.1",
+        "chrome": "160.0.8195.44"
+      },
+      "charts": [
+        {
+          "id": "chart2_1",
+          "title": "Public Policy and Institutional Research Division",
+          "nodes": 5,
+          "edges": 4,
+          "labels": 5,
+          "naturalWidth": 168,
+          "desktop": {
+            "width": 168,
+            "height": 656,
+            "minFont": 14
+          },
+          "phone": {
+            "width": 168,
+            "height": 656,
+            "minFont": 14
+          },
+          "errors": [],
+          "warnings": []
+        },
+        {
+          "id": "chart2_2",
+          "title": "Public Policy & Institutional Research workflow",
+          "nodes": 7,
+          "edges": 7,
+          "labels": 9,
+          "naturalWidth": 370,
+          "desktop": {
+            "width": 370,
+            "height": 799,
+            "minFont": 14
+          },
+          "phone": {
+            "width": 360,
+            "height": 777,
+            "minFont": 13.6
+          },
+          "errors": [],
+          "warnings": []
+        },
+        {
+          "id": "chart2_3",
+          "title": "Repository and discovery",
+          "nodes": 5,
+          "edges": 4,
+          "labels": 6,
+          "naturalWidth": 370,
+          "desktop": {
+            "width": 370,
+            "height": 430,
+            "minFont": 14
+          },
+          "phone": {
+            "width": 360,
+            "height": 418,
+            "minFont": 13.6
+          },
+          "errors": [],
+          "warnings": []
+        },
+        {
+          "id": "chart2_4",
+          "title": "Public Policy & Institutional Research sources",
+          "nodes": 10,
+          "edges": 5,
+          "labels": 10,
+          "naturalWidth": 370,
+          "desktop": {
+            "width": 370,
+            "height": 528,
+            "minFont": 14
+          },
+          "phone": {
+            "width": 360,
+            "height": 514,
+            "minFont": 13.6
+          },
+          "errors": [],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "versions": {
+        "mermaid": "11.12.0",
+        "playwright": "1.66.1",
+        "chrome": "160.0.8195.44"
+      },
+      "charts": [
+        {
+          "id": "chart2_1",
+          "title": "Public Policy and Institutional Research Division",
+          "nodes": 5,
+          "edges": 4,
+          "labels": 5,
+          "naturalWidth": 276,
+          "desktop": {
+            "width": 276,
+            "height": 678,
+            "minFont": 16
+          },
+          "phone": {
+            "width": 276,
+            "height": 678,
+            "minFont": 16
+          },
+          "errors": [],
+          "warnings": []
+        },
+        {
+          "id": "chart2_2",
+          "title": "Public Policy & Institutional Research workflow",
+          "nodes": 7,
+          "edges": 7,
+          "labels": 9,
+          "naturalWidth": 456,
+          "desktop": {
+            "width": 456,
+            "height": 852,
+            "minFont": 16
+          },
+          "phone": {
+            "width": 360,
+            "height": 672,
+            "minFont": 12.6
+          },
+          "errors": [],
+          "warnings": []
+        },
+        {
+          "id": "chart2_3",
+          "title": "Repository and discovery",
+          "nodes": 5,
+          "edges": 4,
+          "labels": 6,
+          "naturalWidth": 439,
+          "desktop": {
+            "width": 439,
+            "height": 502,
+            "minFont": 16
+          },
+          "phone": {
+            "width": 360,
+            "height": 411,
+            "minFont": 13.1
+          },
+          "errors": [],
+          "warnings": []
+        },
+        {
+          "id": "chart2_4",
+          "title": "Public Policy & Institutional Research sources",
+          "nodes": 10,
+          "edges": 5,
+          "labels": 10,
+          "naturalWidth": 411,
+          "desktop": {
+            "width": 411,
+            "height": 654,
+            "minFont": 16
+          },
+          "phone": {
+            "width": 360,
+            "height": 573,
+            "minFont": 14
+          },
+          "errors": [],
+          "warnings": []
+        }
+      ]
+    }
+  ],
+  "method": "Local offline rendering of the four Mermaid blocks. Checks include label bounds and overlap at desktop and phone widths. Host styling can vary."
+}

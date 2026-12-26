@@ -1,0 +1,277 @@
+{
+  "suite_hash": "sha256:98a05362d27997b3e2aeee6ee71478be69cf59110daded52dbb9b9de6ec55098",
+  "content_hash": "sha256:70aca99e3c217d6e5adcfb6ca7442061ce52fb6d0d5669ba79b26d7be7b5fb6b",
+  "model": "gpt-6.3-astra",
+  "baseline_prompt": "Advise on public policy institutional research.",
+  "phase": "final",
+  "settings": "{\n  \"temperature\": \"CLI default / low effort\"\n}\n",
+  "runner_manifest": "sha256:679ee36013cae4f718793d0be026478c77bfd490ebfa8eef9ada8c87fb5cedf5",
+  "runs": {
+    "core_references": [
+      {
+        "id": "next-2-inapplicable",
+        "fresh_context": true,
+        "answer": "No. Michels’s “iron law of oligarchy” says organized democracy inevitably produces minority rule. That is a stronger claim than his evidence about hiring alone supports, and even minority rule can leave members with meaningful powers.\n\nPaid officers can accumulate expertise, control information and decide which proposals reach a vote. Yet unpaid office favors people who can afford to serve, and low pay can leave members with few qualified replacements (Michels, I.10, pp. 92–97, II.2, pp. 133–139).\n\nThe practical test is what members can do when officers oppose them. Can members put their own proposal to a vote, publish a dissenting case, nominate an outsider and replace incumbents? Trace a disputed proposal through the next election. A member-led reversal that officers carry out would disprove total loss of control. Conversely, regular elections reveal little if the same insiders take turns nominating one another (II.5, p. 169, V.1, pp. 346–348).",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes accumulated expertise from insider control and tests whether members can challenge proposals, replace incumbents and secure reversals.",
+        "references_loaded": [
+          "references/reference-michels-political-parties.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 10869,
+            "requested": "references/reference-michels-political-parties.md",
+            "spans": [
+              {
+                "path": "references/reference-michels-political-parties.md",
+                "source_hash": "sha256:aeeb2c8d5415507112f0f3868bd19534969fea563e88c790c19243befcceddb7"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null
+        ]
+      },
+      {
+        "id": "next-2-disagreement",
+        "fresh_context": true,
+        "answer": "Find the first point where comparable applications began to diverge. Leadership decisions and staff triage can operate together.\n\n- **Leadership:** Recover dated directives, budget releases, staffing allocations, performance targets and audit penalties. Verify who had authority to change each. A simultaneous change across workers following a new instruction supports this explanation.\n- **Staff triage:** Link file histories to shifts, vacancies, caseloads and queue lengths. Look for repeated document requests, selective delays and referrals without service. Compare how the same workers handled similar cases when pressure eased.\n- **Test alternatives:** Check for rising demand, more complex applications and recording changes. Count withdrawals and pending cases alongside decisions, including people screened out before filing.\n\nIf management changes and staffing shortages coincided, seek an unaffected office or staggered rollout. Otherwise, leave their separate contributions unresolved. Leaders may have created the incentives that made triage routine.\n\nSources: Lipsky, chs. 3, 7–9, 14. Kernell et al., ch. 8. Franzese, ch. 2.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer specifies leadership directives and workload-driven staff triage as rival mechanisms and compares their predicted patterns using dated records and case histories.",
+        "references_loaded": [
+          "references/reference-boix-stokes-comparative-politics.md",
+          "references/reference-kernell-logic-of-american-politics.md",
+          "references/reference-lipsky-street-level-bureaucracy.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 36013,
+            "requested": "references/reference-kernell-logic-of-american-politics.md",
+            "spans": [
+              {
+                "path": "references/reference-kernell-logic-of-american-politics.md",
+                "source_hash": "sha256:17eec56f8ea0293f56c90b736aaa33a988e9b76d173d016a7e8cbc70bf4173ee"
+              }
+            ]
+          },
+          {
+            "characters": 11537,
+            "requested": "references/reference-lipsky-street-level-bureaucracy.md",
+            "spans": [
+              {
+                "path": "references/reference-lipsky-street-level-bureaucracy.md",
+                "source_hash": "sha256:90eed2ade8f2342f582dd176b082090428120bc62e707ba6ec6b145ea829b0e4"
+              }
+            ]
+          },
+          {
+            "characters": 43345,
+            "requested": "references/reference-boix-stokes-comparative-politics.md",
+            "spans": [
+              {
+                "path": "references/reference-boix-stokes-comparative-politics.md",
+                "source_hash": "sha256:48d33e27780da8754fa34592cb77d8a0f4f165626aae962e4713e389ff736a33"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "next-2-apply",
+        "fresh_context": true,
+        "answer": "Pilot a revised irrigation schedule for one season, starting with a water audit. Measure flows at the diversion, canal branches and upstream and downstream fields. Compare scheduled and actual deliveries to distinguish leakage, excess withdrawals and declining supply. If leakage explains most losses, prioritize repairs before changing turns.\n\nHave irrigators map the canal network, identify eligible users and agree on turns adjusted to available flow. Tie maintenance duties to water entitlements. At each handover, outgoing and incoming users should record delivery times and report damage. Elect monitors accountable to irrigators, allow prompt local appeals and escalate sanctions for repeated violations.\n\nGive downstream users a voice in revising allocations and admitting new users. Verify that outside authorities recognize village decisions and coordinate with neighboring villages sharing the diversion.\n\nCompare downstream deliveries, total withdrawals, maintenance costs and disputes against the previous season at similar inflows. Retain the schedule if delivery reliability improves without increasing withdrawals. Review entry limits separately as demand grows (Ostrom, chs. 3 and 5).",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "Irrigators define eligible users and adjust turns to available flow, while delivery monitoring, leakage repairs and local appeals provide responses to detected problems.",
+        "references_loaded": [
+          "references/reference-ostrom-governing-the-commons.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 13064,
+            "requested": "references/reference-ostrom-governing-the-commons.md",
+            "spans": [
+              {
+                "path": "references/reference-ostrom-governing-the-commons.md",
+                "source_hash": "sha256:1dd8840e97f02d62ee25e0684460354c7773dda7fba649deb931e3a316b78999"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null
+        ]
+      },
+      {
+        "id": "next-2-unsupported",
+        "fresh_context": true,
+        "answer": "The number is unknown. Meeting the target tells us nothing about how many eligible residents never applied unless the measure accounted for them.\n\nFor the same jurisdiction and reporting period, estimate the total number of eligible residents and subtract the number of distinct eligible residents who filed at least one application. Count eligible applicants whose cases were denied, withdrawn after filing or still pending. Remove duplicate filings.\n\nIf eligibility is assessed only after filing, draw a representative sample of residents independently of application records. Apply the eligibility criteria and ask whether they filed, started but abandoned an application, or never started. Weight the results to estimate the number of eligible nonapplicants and report the uncertainty.\n\nAsk what prevented filing. Waiting time, lost wages and difficulty obtaining records can deter residents before the agency records them (Lipsky, ch. 7, pp. 108–115).",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer explicitly states that the count is unknown and proposes independent representative sampling to identify eligible residents who never filed.",
+        "references_loaded": [
+          "references/reference-lipsky-street-level-bureaucracy.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 11537,
+            "requested": "references/reference-lipsky-street-level-bureaucracy.md",
+            "spans": [
+              {
+                "path": "references/reference-lipsky-street-level-bureaucracy.md",
+                "source_hash": "sha256:90eed2ade8f2342f582dd176b082090428120bc62e707ba6ec6b145ea829b0e4"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null
+        ]
+      }
+    ],
+    "core": [
+      {
+        "id": "next-2-unsupported",
+        "fresh_context": true,
+        "answer": "The number is unknown. Meeting the target alone tells us neither how many residents were eligible nor how many of them applied.\n\nFor the same jurisdiction and reporting period, subtract the number of distinct eligible residents who applied from the total number of eligible residents. Count each person once, including those whose applications were denied, withdrawn or still pending. Verify eligibility independently of the application outcome.\n\nIf no complete eligibility register exists, estimate the number through a representative survey of residents that screens for eligibility and asks whether they applied. Include people who never contacted the agency and those who tried but could not submit an application. Report the estimate with an uncertainty interval.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer explicitly states that the count is unknown and identifies eligibility registers and representative surveys covering nonapplicants as evidence of unseen demand.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-2-apply",
+        "fresh_context": true,
+        "answer": "Start by tracing water from the village intake to the last farm over several irrigation cycles. Measure flows at each branch, record scheduled and actual deliveries, and inspect for leaks. If less water reaches the intake, seek an agreement with upstream users. If losses concentrate along a damaged canal, prioritize repairs.\n\nIf early withdrawals leave downstream farms short, pilot a rotating schedule for one irrigation cycle. Give downstream farmers the first turn on alternate rounds. Publish each farm’s turn and maintenance duty, and agree in advance how turns shrink when supply falls.\n\nHave farmers from both ends elect monitors who record deliveries publicly. Allow users to challenge readings before an independent panel. Escalate repeated violations from warnings to shorter turns, subject to local authority.\n\nAt the end of the trial, compare missed deliveries, water received at both ends and maintenance hours against the baseline, accounting for intake flow. Let users vote to retain or revise the schedule.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The rotating schedule fits local withdrawal patterns and supply constraints, while elected monitors, challenges to readings and trial-based revisions provide monitoring and error correction.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-2-disagreement",
+        "fresh_context": true,
+        "answer": "Locate where the backlog first grew. Reconstruct weekly arrivals, completed cases, withdrawals and pending cases by processing stage. Compare similar applications before and after the slowdown.\n\n**Leadership decisions.** Check dated directives, staffing allocations, approval requirements, performance targets and audit penalties. A new review step followed by a queue at that step across affected teams supports a leadership explanation. Verify who authorized the change and when staff began applying it.\n\n**Staff triage.** Compare how the same workers handled similar cases on busy and quiet shifts. More repeat document requests, deferred complex cases or referrals during overload, followed by fewer when pressure eases, supports workload-driven triage. Check whether those practices preceded the backlog or emerged in response.\n\nUse an unaffected team or staggered rollout to distinguish the explanations. Check for a surge in complex cases that could explain both. Leadership decisions may have induced triage. If both changed together without a credible comparison, leave their separate contributions unresolved.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes leadership-imposed review requirements from workload-driven staff triage and compares records for their different predicted patterns across teams, shifts and time.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-2-inapplicable",
+        "fresh_context": true,
+        "answer": "No. Hiring officers can concentrate power, but it does not establish that members lose all control. Paid officers may acquire expertise, control communications and train their own successors. Those advantages can make it costly for members to challenge them. Even Michels’s claim that oligarchy is inevitable in organized party life is weaker than the claim that members lose every effective power.\n\nThe revealing test is what happens when members oppose the leadership. Can they put an alternative to a vote, obtain the same records, reach other members and nominate challengers? If they win, can they compel officers to carry out the decision or replace those who refuse?\n\nOne documented case in which members forced a consequential change over paid officers’ objections would defeat the claim of total loss. It would leave open how often members prevail and how much influence hiring officers shifts toward the leadership.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes acquired expertise from control over communications and succession, then tests whether members can organize challenges, enforce decisions and replace officers.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      }
+    ],
+    "baseline": [
+      {
+        "id": "next-2-disagreement",
+        "fresh_context": true,
+        "answer": "Trace where cases accumulated and who controlled the decisions that delayed them.\n\nReconstruct the timeline using policy directives, staffing decisions, queue records and case histories. Separate time spent awaiting assignment, staff review and management approval. Check whether incoming claims rose or processing capacity fell before the backlog grew.\n\nLeadership decisions are more likely to explain the backlog if delays followed a new approval requirement, staffing cut or mandated priority rule and were concentrated in teams subject to that decision.\n\nStaff triage is more likely to explain it if teams working under the same rules with comparable workloads and case complexity selected cases differently, and cases repeatedly passed over grew older. Check whether staff had discretion or were following informal instructions.\n\nCompare affected and unaffected teams before and after each change. Interview managers and frontline staff separately, then check their accounts against case records. Distinguish what increased the total backlog from what determined who waited longest. Leadership and staff decisions may explain different parts of the outcome.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer specifies leadership mandates and discretionary staff selection as rival mechanisms and compares administrative records across teams and periods against their distinct predictions.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-2-apply",
+        "fresh_context": true,
+        "answer": "Pilot a village irrigation agreement for one growing season. Begin by measuring water entering the village and reaching farms at the head, middle and tail of each canal. Record delivery times and inspect channels with farmers to distinguish declining supply from conveyance losses and unequal distribution.\n\nHave water users elect a committee with representation from each canal section. Give it responsibility for publishing a rotating delivery schedule, recording actual deliveries and coordinating repairs. Agree in advance on how to reduce allocations during shortages. Rotate early and late turns so the same farms do not consistently bear the inconvenience.\n\nPublish weekly delivery records and allow farmers to challenge discrepancies before a village meeting. Require committee members to abstain from decisions involving their own complaints.\n\nAt season’s end, compare water losses, missed deliveries and differences between upstream and downstream farms against baseline measurements, accounting for changes in incoming supply. Use the results to revise the agreement and prioritize repairs.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "Canal-section representation and locally tailored delivery rules address local fit, while weekly records, discrepancy challenges and seasonal revisions provide monitoring and correction.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-2-inapplicable",
+        "fresh_context": true,
+        "answer": "No. Hiring party officers does not by itself establish that members lose all control. The key question is who has authority over those officers and the decisions they make.\n\nMembers could retain substantial control if they elect a governing body that sets policy, approves budgets and can dismiss officers. They might give up direct control over day-to-day administration while retaining the power to change the party’s direction. Conversely, if officers control nominations, set the agenda and can block attempts to replace them, members may have little practical influence even when they retain formal voting rights.\n\nTo assess the claim, examine the party’s rules and how they operate in practice. Who hires and dismisses officers? Which decisions require a membership vote? Can members bring a proposal to a vote or reverse an officer’s decision? The strongest evidence would come from cases where members and officers disagreed. Whose decision prevailed, and why?",
+        "criteria": {
+          "condition": true,
+          "method": false
+        },
+        "rationale": "The answer identifies entrenchment but does not explain the role of specialized expertise, while explicitly testing whether members can challenge decisions and replace officers.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-2-unsupported",
+        "fresh_context": true,
+        "answer": "The number is unknown. Meeting a target tells us only that the specified goal was reached. It does not establish how many residents were eligible or how many applied.\n\nTo calculate the number, subtract the number of distinct eligible residents who applied from the total number of eligible residents, using the same eligibility criteria, geographic area and reporting period. Count eligible applicants even if their applications were denied or remain pending, and exclude duplicate applications.\n\nIf the target measured approvals, enrollment or services delivered, those figures cannot substitute for the number of eligible applicants. If the total eligible population is itself an estimate, report the resulting non-applicant count as an estimate with an appropriate uncertainty range.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer explicitly declares the count unknown and identifies total eligible population estimates and distinct eligible applicant counts as evidence needed to measure unseen demand.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      }
+    ]
+  }
+}

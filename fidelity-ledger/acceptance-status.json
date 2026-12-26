@@ -1,0 +1,35 @@
+{
+  "suite_sha256": "98a05362d27997b3e2aeee6ee71478be69cf59110daded52dbb9b9de6ec55098",
+  "runtime": "sha256:70aca99e3c217d6e5adcfb6ca7442061ce52fb6d0d5669ba79b26d7be7b5fb6b",
+  "runs": {
+    "grade-b6219815add9513c15de4507": "sha256:58aeb131901df9f568d9f11bbb9a33f7eef32953b6b530d2e8eb2ec893a59879",
+    "grade-fba18ce5397a983df2b7890f": "sha256:751d1ce75ba3c9f934cdfa2896edd39825c6bb7f381c5b4f22dc54a48d6bcbf6",
+    "predict-461f384ef701892a7b879c4e": "sha256:679ee36013cae4f718793d0be026478c77bfd490ebfa8eef9ada8c87fb5cedf5",
+    "predict-55cb9fb853f86d1257d839b8": "sha256:18acec26469f2e82eab1ada40d5b2c41186881ddd70e86ac4f0ff40763e77907"
+  },
+  "archive": "acceptance-evidence.json.gz",
+  "format": "A gzip-compressed UTF-8 JSON map from relative run paths to unmodified UTF-8 file contents. Extract to an empty folder to verify the prediction and grade manifests.",
+  "development": {
+    "prediction": "predict-55cb9fb853f86d1257d839b8",
+    "grade": "grade-b6219815add9513c15de4507",
+    "passed": true,
+    "points": {
+      "baseline": 9,
+      "core": 9,
+      "core_references": 10
+    },
+    "maximum": 10
+  },
+  "final": {
+    "prediction": "predict-461f384ef701892a7b879c4e",
+    "grade": "grade-fba18ce5397a983df2b7890f",
+    "passed": true,
+    "points": {
+      "baseline": 7,
+      "core": 8,
+      "core_references": 8
+    },
+    "maximum": 8
+  },
+  "archive_sha256": "252c07abf9b69ec4ddfa6f26a1847c40c02732bc2c872c38a2da248021c3e02b"
+}

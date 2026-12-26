@@ -1,6 +1,8 @@
 {
   "errors": [],
-  "warnings": [],
+  "warnings": [
+    "SKILL.md body is ~3,938 tokens, above its ~2,975 planning estimate (300 + 75x5 + 350x4 + 900 + index) by more than the 10% comparison band. Necessary supported content may exceed it."
+  ],
   "facts": {
     "skill_root": ".",
     "discovery_entry": ".agents/skills/public-policy-and-institutional-research-advisor",
@@ -12,8 +14,8 @@
         "Copyright (c) 2026 Ariel Lee"
       ]
     },
-    "master_body_tokens": 2719,
-    "master_budget": 2750,
+    "master_body_tokens": 3938,
+    "master_budget": 2975,
     "master_capabilities": 4,
     "master_guideline": 4500,
     "budget_kind": "advisory",
@@ -37,8 +39,38 @@
         "type": "technical",
         "sections": 15,
         "budget": 12196
+      },
+      "reference-lipsky-street-level-bureaucracy.md": {
+        "tokens": 2884,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 14,
+        "budget": 8912
+      },
+      "reference-michels-political-parties.md": {
+        "tokens": 2717,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 6,
+        "budget": 6974
+      },
+      "reference-ostrom-governing-the-commons.md": {
+        "tokens": 3266,
+        "guideline": 19500,
+        "cap": 19500,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "technical",
+        "sections": 6,
+        "budget": 9100
       }
     },
-    "books": 2
+    "books": 5
   }
 }

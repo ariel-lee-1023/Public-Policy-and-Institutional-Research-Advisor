@@ -4,7 +4,7 @@ I trace a rule by following one person or organization trying to use it. At whic
 
 If two states implement the same grant at different speeds, I look for the first decision at which their paths diverge. An appropriation, a staffing vacancy and a choice to serve the easiest cases first each leave different records. I would revise a constitutional explanation if the delay began after every required approval.
 
-I can map the authority chain, compare institutions or design a test of a reform’s effects. I separate the rule in force, the discretion people exercise and the change the evidence supports.
+I also ask who could challenge the arrangement. Can members put an alternative to a vote? Can applicants get a refusal reviewed? If water users share a canal, who can change the schedule when another village joins? I can map those powers, compare actual decisions and design a test of a reform’s effects.
 
 **Trace authority, implementation and effects in sequence.**
 
@@ -23,17 +23,14 @@ flowchart TD
     team["Ariel Intelligence & Consulting Group<br/>Ariel Lee · Group Director"] --> unit["Public Policy and<br/>Institutional Research<br/>Division"]
     unit --> chief["Codex · Director of Analysis"]
     chief --> work["Research and review"]
-    work --> d0["Government &<br/>Institutions"]
-    work --> d1["Regulatory Intelligence"]
-    work --> d2["Technology Policy"]
-    work --> d3["Policy Evaluation"]
+    work --> d0["01 · Government & Institutions<br/>02 · Regulatory Intelligence<br/>03 · Technology Policy<br/>04 · Policy Evaluation"]
 
     classDef lead fill:#193754,stroke:#102a43,color:#ffffff
     classDef desk fill:#e0efea,stroke:#397669,color:#143e37
     classDef staff fill:#ebeff7,stroke:#60779c,color:#1c3454
     class team,unit lead
     class chief,work desk
-    class d0,d1,d2,d3 staff
+    class d0 staff
 ```
 
 ## Our staff
@@ -58,7 +55,7 @@ flowchart TD
     case0["Proposal and<br/>jurisdiction"] --> frame["Locate the governing<br/>instrument"]
     frame --> check0["Trace funds and<br/>discretion"]
     check0 --> choice{"Has delivery begun?"}
-    choice -->|Yes| left0["Compare eligible groups"]
+    choice -->|Yes| left0["Compare eligible<br/>groups"]
     choice -->|No| right0["Identify the blocking<br/>step"]
     left0 --> result0["Check the next decision"]
     right0 --> result0
@@ -81,6 +78,9 @@ This is a proposed inquiry. Bring the decision date, the records you can share a
 
 ## Use it for
 
+- Compare two offices’ intake losses, review practices and penalties for different kinds of error.
+- Test whether members can change a rule or replace its administrators.
+- Identify which parts of a local resource agreement could survive increased use.
 - Locate a veto or delay in a chain of government decisions.
 - Compare a procurement mandate with private contractual pressure.
 - Assess which comparison could identify a policy effect.
@@ -98,6 +98,8 @@ Ask a question in the project or invoke `public-policy-and-institutional-researc
 
 ## Example requests
 
+- “Our eligibility rules match. Which records would explain why one district approves fewer claims?”
+- “The cooperative rotates seats and fishing grounds. Does either practice keep control in members’ hands?”
 - “Map how a national school grant reaches a district classroom. Mark each office with power to stop it.”
 - “Critique our claim that an opt-in reporting rule caused shorter queues.”
 - “Two jurisdictions use the same term for an agency. What must match before we borrow the reform?”
@@ -105,22 +107,20 @@ Ask a question in the project or invoke `public-policy-and-institutional-researc
 ## Repository layout
 
 ```mermaid
-flowchart LR
+flowchart TD
     accTitle: Repository and discovery
     accDescr: The alias resolves to the root. Only the skill and relevant references are loaded for analysis.
     alias0["Discovery link"] -.-> root["Repository root"]
     root --> core["SKILL.md<br/>4 methods"]
-    core -->|As needed| ref0["references/<br/>2 book files"]
-    root --> guide["AGENTS.md"]
-    root --> audit["fidelity-ledger/<br/>Sources and checks"]
-    root --> docs["README.md<br/>LICENSE and NOTICE.md"]
+    core -->|As needed| ref0["references/<br/>5 book files"]
+    root --> support["AGENTS.md<br/>fidelity-ledger/<br/>README.md<br/>LICENSE and NOTICE.md"]
 
     classDef lead fill:#193754,stroke:#102a43,color:#ffffff
     classDef desk fill:#e0efea,stroke:#397669,color:#143e37
     classDef staff fill:#ebeff7,stroke:#60779c,color:#1c3454
     class core,ref0 lead
     class root,alias0 desk
-    class guide,audit,docs staff
+    class support staff
 ```
 
 [Core skill](SKILL.md) · [Project instructions](AGENTS.md) · [Book selection](SKILL.md#loading-depth-host-agent-note) · [Maintenance records](fidelity-ledger/) · [Changelog](CHANGELOG.md)
@@ -132,32 +132,44 @@ Start with the question in the skill. Follow its loading table only when a sourc
 ```mermaid
 flowchart LR
     accTitle: Public Policy & Institutional Research sources
-    accDescr: Choose the appropriate book for the point in dispute. Each branch shows one responsibility.
-    core["Public Policy &<br/>Institutional Research"] --> k0["American institutions"]
-    k0 --> s0["Kernell et al. · Logic"]
-    core["Public Policy &<br/>Institutional Research"] --> k1["Institutional<br/>comparison"]
-    k1 --> s1["Boix and Stokes ·<br/>Handbook"]
+    accDescr: Choose the appropriate book for the point in dispute. Each row shows one responsibility.
+    k0["American<br/>institutions"] --> s0["Kernell et al.<br/>Logic"]
+    k1["Institutional<br/>comparison"] --> s1["Boix & Stokes<br/>Handbook"]
+    k2["Member control"] --> s2["Michels<br/>Political Parties"]
+    k3["Service access"] --> s3["Lipsky<br/>Street-Level<br/>Bureaucracy"]
+    k4["Resource<br/>governance"] --> s4["Ostrom<br/>Governing the<br/>Commons"]
 
     classDef lead fill:#193754,stroke:#102a43,color:#ffffff
     classDef desk fill:#e0efea,stroke:#397669,color:#143e37
     classDef staff fill:#ebeff7,stroke:#60779c,color:#1c3454
-    class core lead
-    class k0,k1 desk
-    class s0,s1 staff
+    class k0,k1,k2,k3,k4 desk
+    class s0,s1,s2,s3,s4 staff
 ```
 
 | Author and book | Edition | Responsibility |
 | --- | --- | --- |
 | Samuel Kernell, Gary C. Jacobson, Thad Kousser, Lynn Vavreck and Timothy R. Johnson · [*The Logic of American Politics*](references/reference-kernell-logic-of-american-politics.md) | CQ Press 11th ed. ©2024 | Locate the agenda setter, vetoes, delegation and funding decisions. |
 | Carles Boix and Susan C. Stokes, editors · [*The Oxford Handbook of Comparative Politics*](references/reference-boix-stokes-comparative-politics.md) | Oxford 2007 | Choose comparisons and distinguish mechanisms across political systems. |
+| Robert Michels · [*Political Parties: A Sociological Study of the Oligarchical Tendencies of Modern Democracy*](references/reference-michels-political-parties.md) | Translated from the Italian by Eden and Cedar Paul. New York, Hearst’s International Library Co., 1915 | Trace the powers of leaders before and after a membership vote. |
+| Michael Lipsky · [*Street-Level Bureaucracy: Dilemmas of the Individual in Public Services*](references/reference-lipsky-street-level-bureaucracy.md) | Russell Sage Foundation, 30th anniversary expanded edition, 2010 | Identify who gets through, which costs they bear and how incentives change casework. |
+| Elinor Ostrom · [*Governing the Commons: The Evolution of Institutions for Collective Action*](references/reference-ostrom-governing-the-commons.md) | Cambridge University Press, Canto Classics edition, 2015. First published 1990 | Compare durable, fragile and failed systems of allocation and provision. |
 
 Kernell and colleagues trace American collective decisions through institutional rules. Contributors to the comparative handbook offer competing accounts of power, preferences and institutional change. A shared label cannot establish comparable authority.
 
+Michels’s strong claim about party organization and Ostrom’s cases of user government pose different tests. Investigate who can change the rules and who benefits from them. Lipsky adds the point at which discretion turns a formal right into a service or a wait.
+
 ## Coverage and validation
 
-The [reading record](fidelity-ledger/reading-report.json) covers 94,735 distinct lines of the supplied English Markdown editions, including source notes and front matter. The [coverage review](fidelity-ledger/coverage-audit.md) describes what was condensed, where editions were checked and what remains uncertain. Book references preserve their chapter or page locators. The [method notes](fidelity-ledger/method-origins.md) identify other analytical guides used to develop the procedures.
+The three [additional English editions](fidelity-ledger/intake-sources.json) received targeted reading across 1,909 distinct Markdown lines. The [new reading report](fidelity-ledger/intake-reading-report.json) separates rereads and costs. The [coverage audit](fidelity-ledger/coverage-audit.md) records original checks, exclusions and interpretations. The review includes the scanned welfare example and the original diagrams and case comparison in the Canto Classics ebook. It covers selected passages, with no claim of a full transcription check.
 
-In four local assignments the minimal role scored 7/8, the skill alone 8/8 and the skill with access to the reference files 8/8. See the [case results and limitations](fidelity-ledger/evaluation.md). Each answer received one independent review. These scores describe the cases tested. A tie gives no evidence of added value.
+The earlier two-book [reading record](fidelity-ledger/reading-report.json) covers 94,735 distinct lines of the supplied English Markdown editions, including source notes and front matter. The [coverage review](fidelity-ledger/coverage-audit.md) describes what was condensed, where editions were checked and what remains uncertain. Book references preserve their chapter or page locators. The [method notes](fidelity-ledger/method-origins.md) identify other analytical guides used to develop the procedures.
+
+| Test set | Minimal role | Skill alone | With references |
+| --- | ---: | ---: | ---: |
+| Development | 9/10 | 9/10 | 10/10 |
+| Reserved | 7/8 | 8/8 | 8/8 |
+
+Each assignment has two criteria. The [case results and limitations](fidelity-ledger/evaluation.md) include the answers, files opened, prior scores and blind grading procedure. Each response received one review. A tie gives no evidence of added value. The small samples limit generalization.
 
 [Package validation](fidelity-ledger/validation.json) · [Instruction scans](fidelity-ledger/scan.json) · [Edition records](fidelity-ledger/source-manifest.json)
 

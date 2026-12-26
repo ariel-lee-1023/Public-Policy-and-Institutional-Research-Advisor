@@ -89,3 +89,54 @@ The 2007 Oxford PDF has 1,035 physical pages and the Markdown has 1,035 distinct
 | 33–38 | Test responsibility, fiscal cycles, insurance design, credibility, competing causes of exit and distributional reactions to the next reform. | Omitted cross-study pooling and unsupported claims of personal motive. Definitions, observation periods and assignment processes differ. |
 
 **Direct-statement review and loading.** Headings identify the contributors responsible. Imperatives adapt procedures to an assignment and the judgment section compares implications. Preserve both perspectives on the border example. Matching can inform an investigation without eliminating hidden differences. A counterexample has different force against a necessary condition and an average tendency. Treat public compliance as evidence of conduct and seek independent evidence of belief. For a group-size prediction inspect the good and how additional contributors affect its provision. For a presidential system combining two mandates, Powell’s aggregation criteria require the separate branch analysis pressed by Samuels. Load the chapter corresponding to the unresolved inference before issuing a comparison or reform recommendation.
+
+## 2026-12-26 · Leadership, implementation and resource governance
+
+The [new manifest](intake-sources.json) identifies three English works, their originals and separate English references. English remains the language of the core and the default for replies. Michels is the 1915 English translation. No language override was applied. The opening and host instruction keep an unsolicited change of input language from changing the default and honor an explicit request within its scope.
+
+**Method and prior coverage.** The two earlier references were read and left unchanged. Kernell et al., chapters 6, 8 and 13, already cover legislative scheduling, oversight and interests. Michels adds access to nomination, the organizational press and the possibility of replacement. Lipsky supplies the choices hidden in a completed file count. The handbook’s Ostrom contribution (chapter 8) already treats group size, reciprocity and enforcement. The monograph adds linked decision levels, institution building and reversals across sites. The district comparison, file sampling, test of leadership turnover and cross-source judgments belong to the advisor. No separate prior distillation was assigned.
+
+The [slice ledger](intake-reading-ledger.json) uses one-based inclusive lines in each supplied Markdown, including blanks within selected ranges. [Totals](intake-reading-report.json) count these ranges once and overlaps separately. Tokens use the tool’s character estimator on displayed source text after collapsing spaces, markup and link targets. Structural probes, search hits, PDF and AZW checks are separate from this expenditure. These are selected readings, with all six parts, fourteen chapters and six chapters respectively represented. They do not establish that every passage or conversion was checked. Prose extraction showed no indented-code or pipe-table rows. The supplied diagrams still needed original inspection.
+
+### Michels · reference-michels-political-parties.md
+
+Checked the English PDF text at pp. 3, 96, 169, 346 and 401. The preface, Markdown 395–463, identifies the translation route and wartime addition. In I–II, 1805–1836, 1940–1953, 4630–4696, 5384–5398, 6440–6459, 6708–6717, 6882–7009, 7509–7513 and 8190–8208 supply the technical, psychological, salary, publicity and nomination mechanisms. These location bands contain selected slices. The exact reads are in the ledger. The congress example preserves the correspondent’s two explanations and follows the footnote across pp. 96–97. The reread limits mutual nomination to reported localities.
+
+III–VI retain Bonapartism and control of assets (11091–11111, 11971–11994), embourgeoisement (13797–13821), referendum, renunciation, syndicalist and anarchist alternatives, the league proposal (17143–18390), organizational survival and the iron law (19765–19793, 20382–20400). Beyond the agenda inquiry, 10565–10575 qualifies decentralization and 18439–18456 allows external democratization under internal oligarchy. Both changed the core. The final qualification on democratic effort survives (20610–20633). The ethical preamble, personality catalogues, national comparisons, lists of intellectuals and wartime chronology are outside the institutional test. The party claim retains its original strength as a thesis, with no modern frequency estimate.
+
+### Lipsky · reference-lipsky-street-level-bureaucracy.md
+
+Visually inspected PDF images 1, 4, 15, 126, 184 and 243–246. The catalog block on image 4 itself says “democracy.” The cover, title information and work identify *Street-Level Bureaucracy*. The added preface limits the occupational generalization (343–357, reread) and chapter 14 changes how much leverage to allow managers. Chapters 1–6 supply discretion, autonomy, the five work conditions, advocacy and alienation. Chapters 7–10 supply client costs, queue order, triage, creaming versus gratification, screening, rubber stamping, referral, appeals, emergency exceptions and adjustments to perceived task and client. The preface and the possibility of legitimate emergency priority (1881–1884) guard against diagnosing every routine as harmful. A further surprise at 3391–3395 is the geographic constraint on voucher choice.
+
+Chapters 11–14 supply target displacement, persistence, autonomy, contracting and management. The worked welfare comparison comes from images 243–246, including the omitted error category, Behn’s four elements and the outcome dispute. No quantitative placement estimates or historical staffing counts carried over. Fiscal chronology, occupational anecdotes and professional movements are condensed to constraints on service. School accountability and child protection remain cautions about generalization.
+
+### Ostrom · reference-ostrom-governing-the-commons.md
+
+Checked the original AZW text for edition, principles and case labels. Inspected embedded figures 1.1–1.5, 2.2–2.3, 6.1–6.5 and table 5.2. The prose at line 458 gives conflicting equilibrium payoffs. The incentive comparison uses the actual four cells of figure 1.4, with −1.4 for each defector under mutual defection. Figure 1.1 shows zero in the unregulated case. The agreement threshold belongs only to Game 5 (502). Table 5.2 marks Gal Oya sanctions as missing data and mountain nesting as inapplicable.
+
+Chapters 1–2 retain the three models, alternative contracts, stock and flow, provision, three puzzles, three rule levels and formal versus actual rules (526–546, 628–634, 734–740, 814–868). Chapter 3 keeps all eight principles and the limit on necessity (1196–1232). Chapters 4–5 compare negotiated rights, districts and gradual public coordination with regional failure (1470–1472, 1696–1738, 1813, 2209). Beyond the principle list, 2115 revises the Alanya example to fragile and 2387 reverses a superficial lesson about transfer. Chapter 6 retains the benefits, change costs, monitoring costs, norms and aggregation framework. Line 634 excludes major outside effects. The comparison condenses Japanese and Philippine institutions and Turkish failures to the relevant classifications. Individual canal maps, net sequences, local litigation histories and full game derivations are omitted because the decision turns on rules and monitoring incentives.
+
+### Direct statements and allocation
+
+Each new file was compared with the source locations above for direct exposition, limits and named attributions. The correspondent, Peter Blau, Robert Behn and Fikret Berkes remain identified. The examples preserve uncertainty about votes, program effects and future entry. The separate applications in the core require evidence in the target jurisdiction.
+
+The working allowance of 2,600 estimated tokens per reference triggered input review at four times that cost. The extra checks addressed actual counterexamples, contested figures and reform conditions. The editorial ranges below allow more room for the multi-level comparison than for the leadership channels. The toolkit’s chapter formula would allocate more space than these selected tasks require. Estimates omit core frontmatter. Body excludes headings and the opening source block or the core’s loading note. Components are approximate because of rounding and separators.
+
+| File | Planned whole file | Actual whole file | Body | Headings | Source or routing |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Michels | 2,300–2,900 | 2,717 | 2,459 | 115 | 138 |
+| Lipsky | 2,500–3,100 | 2,884 | 2,678 | 98 | 103 |
+| Ostrom | 2,600–3,500 | 3,266 | 3,072 | 84 | 104 |
+| SKILL.md | 3,500–4,100 | 3,938 | 3,332 | 67 | 534 |
+
+The core exceeds the 2,975 estimate because the four retained desks now separate legal delegation, local changes and rationing and specify evidence against each. The implementation tests and dispute over member control belong before loading. Source cases and technical detail stay in the three references.
+
+## Runtime and source allocation
+
+The expanded English skill uses an estimated 3,938 tokens against a planning estimate of 2,975. Its instructions cover the decisions shared across cases. Source-specific support stays in the files below. Whole-file lengths are estimates. Actual retrieval volumes are reported with the [evaluation](evaluation.md). The [intake manifest](intake-sources.json) records edition, language and fingerprints separately from the earlier collection. The [reading report](intake-reading-report.json) summarizes selected reading windows. This intake used targeted checks, including comparison to the original editions.
+
+| Added reference | Estimated tokens | Reading IDs |
+| --- | ---: | --- |
+| [Political Parties: A Sociological Study of the Oligarchical Tendencies of Modern Democracy](../references/reference-michels-political-parties.md) | 2717 | michels-political-parties |
+| [Street-Level Bureaucracy: Dilemmas of the Individual in Public Services](../references/reference-lipsky-street-level-bureaucracy.md) | 2884 | lipsky-street-level-bureaucracy |
+| [Governing the Commons: The Evolution of Institutions for Collective Action](../references/reference-ostrom-governing-the-commons.md) | 3266 | ostrom-governing-the-commons |

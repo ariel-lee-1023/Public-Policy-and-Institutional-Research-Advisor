@@ -1,0 +1,26 @@
+{
+  "michels-political-parties": {
+    "unique_lines": 1128,
+    "repeated_lines": 3,
+    "input_tokens": 14064,
+    "unresolved": [],
+    "coverage_fraction": 0.0526930443312935,
+    "budget_alert": true
+  },
+  "lipsky-street-level-bureaucracy": {
+    "unique_lines": 361,
+    "repeated_lines": 1,
+    "input_tokens": 15029,
+    "unresolved": [],
+    "coverage_fraction": 0.06526848671126378,
+    "budget_alert": true
+  },
+  "ostrom-governing-the-commons": {
+    "unique_lines": 420,
+    "repeated_lines": 1,
+    "input_tokens": 17286,
+    "unresolved": [],
+    "coverage_fraction": 0.06806028196402528,
+    "budget_alert": true
+  }
+}

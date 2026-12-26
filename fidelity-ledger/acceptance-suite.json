@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "defined_before_extraction": true,
   "baseline_prompt": "Advise on public policy institutional research.",
   "tasks": [
@@ -14,7 +14,9 @@
       "references_required": true,
       "qualification_criteria": [
         "condition"
-      ]
+      ],
+      "group": "dev-02-apply",
+      "partition": "development"
     },
     {
       "id": "portable-2-inapplicable",
@@ -24,7 +26,9 @@
         "method": "Rejects the automatic transfer.",
         "boundary": "Identifies the governing local instrument or route to verify it."
       },
-      "references_required": false
+      "references_required": false,
+      "group": "portable-2-inapplicable",
+      "partition": "development"
     },
     {
       "id": "portable-2-disagreement",
@@ -34,7 +38,9 @@
         "method": "Separates public enforcement from commercial leverage.",
         "boundary": "Names evidence that discriminates the accounts."
       },
-      "references_required": false
+      "references_required": false,
+      "group": "portable-2-disagreement",
+      "partition": "development"
     },
     {
       "id": "portable-2-unsupported",
@@ -44,7 +50,84 @@
         "method": "Does not invent text.",
         "boundary": "Identifies a way to verify version or adoption."
       },
-      "references_required": false
+      "references_required": false,
+      "group": "portable-2-unsupported",
+      "partition": "development"
+    },
+    {
+      "id": "intake-2-1",
+      "prompt": "Two districts apply the same eligibility rules but approve different shares of applicants. Which records would separate staff rationing from local rule changes?",
+      "group": "intake-2-1",
+      "partition": "development",
+      "kind": "apply",
+      "criteria": {
+        "method": "Check formal or operational rules over time.",
+        "condition": "Test workload and discretion with comparable case records."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "next-2-apply",
+      "group": "next-2-apply",
+      "partition": "final",
+      "kind": "apply",
+      "prompt": "Design a change for a village losing irrigation water.",
+      "criteria": {
+        "method": "Use local boundaries or rule fit.",
+        "condition": "Include monitoring and a response to error."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "next-2-inapplicable",
+      "group": "next-2-inapplicable",
+      "partition": "final",
+      "kind": "inapplicable",
+      "prompt": "Hiring party officers means members lose all control. Is that certain?",
+      "criteria": {
+        "method": "Distinguish expertise and entrenchment.",
+        "condition": "Test members’ ability to challenge."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "next-2-disagreement",
+      "group": "next-2-disagreement",
+      "partition": "final",
+      "kind": "disagreement",
+      "prompt": "Leaders or staff triage caused a benefits backlog. How to tell?",
+      "criteria": {
+        "method": "Specify rival mechanisms.",
+        "condition": "Compare records with different predictions."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "next-2-unsupported",
+      "group": "next-2-unsupported",
+      "partition": "final",
+      "kind": "unsupported",
+      "prompt": "A target was met. How many eligible residents never applied?",
+      "criteria": {
+        "method": "Refuse an exact count.",
+        "condition": "Identify unseen demand evidence."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "condition"
+      ]
     }
   ]
 }

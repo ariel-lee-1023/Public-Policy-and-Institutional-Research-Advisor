@@ -1,0 +1,1611 @@
+{
+  "sources": {
+    "michels-political-parties": {
+      "lines": 21407,
+      "output_budget": 2600
+    },
+    "lipsky-street-level-bureaucracy": {
+      "lines": 5531,
+      "output_budget": 2600
+    },
+    "ostrom-governing-the-commons": {
+      "lines": 6171,
+      "output_budget": 2600
+    }
+  },
+  "reads": [
+    {
+      "source": "michels-political-parties",
+      "start": 28,
+      "end": 317,
+      "tokens": 777,
+      "reason": "Edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 395,
+      "end": 463,
+      "tokens": 1088,
+      "reason": "Edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 673,
+      "end": 688,
+      "tokens": 155,
+      "reason": "Delegation, expertise and control",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 1442,
+      "end": 1465,
+      "tokens": 260,
+      "reason": "Delegation, expertise and control",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 1805,
+      "end": 1836,
+      "tokens": 451,
+      "reason": "Delegation, expertise and control",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 2481,
+      "end": 2494,
+      "tokens": 101,
+      "reason": "Delegation, expertise and control",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 2651,
+      "end": 2660,
+      "tokens": 124,
+      "reason": "Delegation, expertise and control",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 3400,
+      "end": 3416,
+      "tokens": 476,
+      "reason": "Delegation, expertise and control",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 4370,
+      "end": 4392,
+      "tokens": 248,
+      "reason": "Delegation, expertise and control",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 4630,
+      "end": 4678,
+      "tokens": 793,
+      "reason": "Delegation, expertise and control",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 5172,
+      "end": 5207,
+      "tokens": 635,
+      "reason": "Delegation, expertise and control",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 5384,
+      "end": 5398,
+      "tokens": 478,
+      "reason": "Delegation, expertise and control",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 5668,
+      "end": 5682,
+      "tokens": 304,
+      "reason": "Delegation, expertise and control",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 6882,
+      "end": 6907,
+      "tokens": 276,
+      "reason": "Delegation, expertise and control",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 8190,
+      "end": 8208,
+      "tokens": 352,
+      "reason": "Delegation, expertise and control",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 9631,
+      "end": 9649,
+      "tokens": 158,
+      "reason": "Delegation, expertise and control",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 998,
+      "end": 1012,
+      "tokens": 180,
+      "reason": "Rival explanations and countermeasures",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 2949,
+      "end": 2953,
+      "tokens": 388,
+      "reason": "Rival explanations and countermeasures",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 4682,
+      "end": 4696,
+      "tokens": 140,
+      "reason": "Rival explanations and countermeasures",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 6440,
+      "end": 6459,
+      "tokens": 265,
+      "reason": "Rival explanations and countermeasures",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 6708,
+      "end": 6717,
+      "tokens": 225,
+      "reason": "Rival explanations and countermeasures",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 6995,
+      "end": 7009,
+      "tokens": 190,
+      "reason": "Rival explanations and countermeasures",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 8735,
+      "end": 8748,
+      "tokens": 150,
+      "reason": "Rival explanations and countermeasures",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 10556,
+      "end": 10577,
+      "tokens": 178,
+      "reason": "Rival explanations and countermeasures",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 11091,
+      "end": 11111,
+      "tokens": 304,
+      "reason": "Rival explanations and countermeasures",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 11971,
+      "end": 11983,
+      "tokens": 142,
+      "reason": "Rival explanations and countermeasures",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 13797,
+      "end": 13806,
+      "tokens": 92,
+      "reason": "Rival explanations and countermeasures",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 15354,
+      "end": 15366,
+      "tokens": 200,
+      "reason": "Rival explanations and countermeasures",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 16342,
+      "end": 16350,
+      "tokens": 92,
+      "reason": "Rival explanations and countermeasures",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 17143,
+      "end": 17169,
+      "tokens": 359,
+      "reason": "Rival explanations and countermeasures",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 17317,
+      "end": 17322,
+      "tokens": 143,
+      "reason": "Rival explanations and countermeasures",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 18141,
+      "end": 18163,
+      "tokens": 488,
+      "reason": "Rival explanations and countermeasures",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 18403,
+      "end": 18413,
+      "tokens": 52,
+      "reason": "Rival explanations and countermeasures",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 18439,
+      "end": 18456,
+      "tokens": 319,
+      "reason": "Rival explanations and countermeasures",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 19999,
+      "end": 20005,
+      "tokens": 273,
+      "reason": "Rival explanations and countermeasures",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 20382,
+      "end": 20400,
+      "tokens": 372,
+      "reason": "Rival explanations and countermeasures",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 20610,
+      "end": 20633,
+      "tokens": 308,
+      "reason": "Rival explanations and countermeasures",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 1940,
+      "end": 1953,
+      "tokens": 185,
+      "reason": "Check disputed counterforces after budget review",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 2644,
+      "end": 2650,
+      "tokens": 130,
+      "reason": "Check disputed counterforces after budget review",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 7509,
+      "end": 7513,
+      "tokens": 356,
+      "reason": "Check disputed counterforces after budget review",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 11985,
+      "end": 11994,
+      "tokens": 168,
+      "reason": "Check disputed counterforces after budget review",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 13807,
+      "end": 13821,
+      "tokens": 128,
+      "reason": "Check disputed counterforces after budget review",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 17222,
+      "end": 17231,
+      "tokens": 109,
+      "reason": "Check disputed counterforces after budget review",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 18171,
+      "end": 18193,
+      "tokens": 324,
+      "reason": "Check disputed counterforces after budget review",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 18372,
+      "end": 18383,
+      "tokens": 291,
+      "reason": "Check disputed counterforces after budget review",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 19765,
+      "end": 19782,
+      "tokens": 342,
+      "reason": "Check disputed counterforces after budget review",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 20103,
+      "end": 20107,
+      "tokens": 129,
+      "reason": "Check disputed counterforces after budget review",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 19783,
+      "end": 19793,
+      "tokens": 98,
+      "reason": "Direction of alignment and anti-authoritarian exceptions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 18384,
+      "end": 18390,
+      "tokens": 45,
+      "reason": "Direction of alignment and anti-authoritarian exceptions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 36,
+      "end": 209,
+      "tokens": 1230,
+      "reason": "Edition, contents, discretion and conditions of work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 275,
+      "end": 275,
+      "tokens": 254,
+      "reason": "Edition, contents, discretion and conditions of work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 343,
+      "end": 347,
+      "tokens": 360,
+      "reason": "Edition, contents, discretion and conditions of work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 479,
+      "end": 479,
+      "tokens": 171,
+      "reason": "Edition, contents, discretion and conditions of work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 626,
+      "end": 631,
+      "tokens": 203,
+      "reason": "Edition, contents, discretion and conditions of work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 649,
+      "end": 653,
+      "tokens": 122,
+      "reason": "Edition, contents, discretion and conditions of work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 715,
+      "end": 715,
+      "tokens": 123,
+      "reason": "Edition, contents, discretion and conditions of work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 815,
+      "end": 831,
+      "tokens": 382,
+      "reason": "Edition, contents, discretion and conditions of work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 863,
+      "end": 867,
+      "tokens": 388,
+      "reason": "Edition, contents, discretion and conditions of work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 981,
+      "end": 985,
+      "tokens": 736,
+      "reason": "Edition, contents, discretion and conditions of work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 1025,
+      "end": 1025,
+      "tokens": 153,
+      "reason": "Edition, contents, discretion and conditions of work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 1173,
+      "end": 1177,
+      "tokens": 562,
+      "reason": "Edition, contents, discretion and conditions of work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 1277,
+      "end": 1277,
+      "tokens": 205,
+      "reason": "Edition, contents, discretion and conditions of work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 1357,
+      "end": 1357,
+      "tokens": 271,
+      "reason": "Edition, contents, discretion and conditions of work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 1517,
+      "end": 1519,
+      "tokens": 233,
+      "reason": "Edition, contents, discretion and conditions of work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 1559,
+      "end": 1563,
+      "tokens": 346,
+      "reason": "Edition, contents, discretion and conditions of work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 1671,
+      "end": 1675,
+      "tokens": 264,
+      "reason": "Edition, contents, discretion and conditions of work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 1677,
+      "end": 1681,
+      "tokens": 223,
+      "reason": "Rationing through demand, selection and complaint costs",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 1783,
+      "end": 1783,
+      "tokens": 139,
+      "reason": "Rationing through demand, selection and complaint costs",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 1801,
+      "end": 1805,
+      "tokens": 441,
+      "reason": "Rationing through demand, selection and complaint costs",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 1851,
+      "end": 1851,
+      "tokens": 215,
+      "reason": "Rationing through demand, selection and complaint costs",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 1881,
+      "end": 1884,
+      "tokens": 389,
+      "reason": "Rationing through demand, selection and complaint costs",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 1893,
+      "end": 1893,
+      "tokens": 308,
+      "reason": "Rationing through demand, selection and complaint costs",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 1939,
+      "end": 1939,
+      "tokens": 267,
+      "reason": "Rationing through demand, selection and complaint costs",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 2063,
+      "end": 2075,
+      "tokens": 716,
+      "reason": "Rationing through demand, selection and complaint costs",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 2087,
+      "end": 2087,
+      "tokens": 205,
+      "reason": "Rationing through demand, selection and complaint costs",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 2127,
+      "end": 2127,
+      "tokens": 187,
+      "reason": "Rationing through demand, selection and complaint costs",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 2393,
+      "end": 2399,
+      "tokens": 318,
+      "reason": "Rationing through demand, selection and complaint costs",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 2417,
+      "end": 2419,
+      "tokens": 124,
+      "reason": "Rationing through demand, selection and complaint costs",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 2455,
+      "end": 2455,
+      "tokens": 183,
+      "reason": "Rationing through demand, selection and complaint costs",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 2491,
+      "end": 2496,
+      "tokens": 424,
+      "reason": "Rationing through demand, selection and complaint costs",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 2525,
+      "end": 2525,
+      "tokens": 51,
+      "reason": "Rationing through demand, selection and complaint costs",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 2659,
+      "end": 2661,
+      "tokens": 101,
+      "reason": "Rationing through demand, selection and complaint costs",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 2767,
+      "end": 2769,
+      "tokens": 399,
+      "reason": "Rationing through demand, selection and complaint costs",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 2945,
+      "end": 2945,
+      "tokens": 206,
+      "reason": "Rationing through demand, selection and complaint costs",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 2979,
+      "end": 2979,
+      "tokens": 184,
+      "reason": "Rationing through demand, selection and complaint costs",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 3263,
+      "end": 3263,
+      "tokens": 128,
+      "reason": "Rationing through demand, selection and complaint costs",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 3381,
+      "end": 3381,
+      "tokens": 148,
+      "reason": "Rationing through demand, selection and complaint costs",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 3433,
+      "end": 3433,
+      "tokens": 57,
+      "reason": "Rationing through demand, selection and complaint costs",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 3547,
+      "end": 3547,
+      "tokens": 194,
+      "reason": "Rationing through demand, selection and complaint costs",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 3713,
+      "end": 3713,
+      "tokens": 147,
+      "reason": "Rationing through demand, selection and complaint costs",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 3831,
+      "end": 3833,
+      "tokens": 271,
+      "reason": "Rationing through demand, selection and complaint costs",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 3935,
+      "end": 3937,
+      "tokens": 231,
+      "reason": "Rationing through demand, selection and complaint costs",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 4021,
+      "end": 4021,
+      "tokens": 235,
+      "reason": "Rationing through demand, selection and complaint costs",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 4077,
+      "end": 4079,
+      "tokens": 128,
+      "reason": "Rationing through demand, selection and complaint costs",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 833,
+      "end": 839,
+      "tokens": 13,
+      "reason": "Reform conditions and counterexamples",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 2527,
+      "end": 2529,
+      "tokens": 91,
+      "reason": "Reform conditions and counterexamples",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 3383,
+      "end": 3385,
+      "tokens": 0,
+      "reason": "Reform conditions and counterexamples",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 3441,
+      "end": 3441,
+      "tokens": 71,
+      "reason": "Reform conditions and counterexamples",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 3929,
+      "end": 3931,
+      "tokens": 341,
+      "reason": "Reform conditions and counterexamples",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 3945,
+      "end": 3945,
+      "tokens": 9,
+      "reason": "Reform conditions and counterexamples",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 3985,
+      "end": 3985,
+      "tokens": 145,
+      "reason": "Reform conditions and counterexamples",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 4091,
+      "end": 4091,
+      "tokens": 168,
+      "reason": "Reform conditions and counterexamples",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 841,
+      "end": 843,
+      "tokens": 46,
+      "reason": "Residual conditions and client choice",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 3391,
+      "end": 3395,
+      "tokens": 437,
+      "reason": "Residual conditions and client choice",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 3721,
+      "end": 3723,
+      "tokens": 317,
+      "reason": "Residual conditions and client choice",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 3943,
+      "end": 3943,
+      "tokens": 142,
+      "reason": "Residual conditions and client choice",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 353,
+      "end": 355,
+      "tokens": 3,
+      "reason": "Political limits, work conditions and anniversary revisions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 845,
+      "end": 845,
+      "tokens": 76,
+      "reason": "Political limits, work conditions and anniversary revisions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 3181,
+      "end": 3183,
+      "tokens": 0,
+      "reason": "Political limits, work conditions and anniversary revisions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 3297,
+      "end": 3297,
+      "tokens": 103,
+      "reason": "Political limits, work conditions and anniversary revisions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 3895,
+      "end": 3895,
+      "tokens": 142,
+      "reason": "Political limits, work conditions and anniversary revisions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 3921,
+      "end": 3921,
+      "tokens": 59,
+      "reason": "Political limits, work conditions and anniversary revisions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 3991,
+      "end": 3991,
+      "tokens": 0,
+      "reason": "Political limits, work conditions and anniversary revisions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 1,
+      "end": 185,
+      "tokens": 1486,
+      "reason": "Edition and chapter structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 186,
+      "end": 278,
+      "tokens": 461,
+      "reason": "Concepts, models and procedure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 352,
+      "end": 352,
+      "tokens": 199,
+      "reason": "Concepts, models and procedure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 373,
+      "end": 373,
+      "tokens": 0,
+      "reason": "Concepts, models and procedure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 418,
+      "end": 418,
+      "tokens": 210,
+      "reason": "Concepts, models and procedure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 475,
+      "end": 475,
+      "tokens": 0,
+      "reason": "Concepts, models and procedure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 526,
+      "end": 546,
+      "tokens": 1286,
+      "reason": "Concepts, models and procedure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 624,
+      "end": 628,
+      "tokens": 122,
+      "reason": "Concepts, models and procedure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 709,
+      "end": 709,
+      "tokens": 0,
+      "reason": "Concepts, models and procedure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 754,
+      "end": 754,
+      "tokens": 0,
+      "reason": "Concepts, models and procedure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 814,
+      "end": 818,
+      "tokens": 780,
+      "reason": "Concepts, models and procedure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 830,
+      "end": 830,
+      "tokens": 157,
+      "reason": "Concepts, models and procedure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 850,
+      "end": 854,
+      "tokens": 455,
+      "reason": "Concepts, models and procedure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 868,
+      "end": 868,
+      "tokens": 197,
+      "reason": "Concepts, models and procedure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 882,
+      "end": 882,
+      "tokens": 171,
+      "reason": "Concepts, models and procedure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 1196,
+      "end": 1232,
+      "tokens": 669,
+      "reason": "Design conditions, exceptions and institutional change",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 1294,
+      "end": 1294,
+      "tokens": 250,
+      "reason": "Design conditions, exceptions and institutional change",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 1326,
+      "end": 1326,
+      "tokens": 111,
+      "reason": "Design conditions, exceptions and institutional change",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 1344,
+      "end": 1344,
+      "tokens": 29,
+      "reason": "Design conditions, exceptions and institutional change",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 1354,
+      "end": 1354,
+      "tokens": 194,
+      "reason": "Design conditions, exceptions and institutional change",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 1696,
+      "end": 1696,
+      "tokens": 157,
+      "reason": "Design conditions, exceptions and institutional change",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 1714,
+      "end": 1714,
+      "tokens": 145,
+      "reason": "Design conditions, exceptions and institutional change",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 1738,
+      "end": 1738,
+      "tokens": 206,
+      "reason": "Design conditions, exceptions and institutional change",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 1847,
+      "end": 1847,
+      "tokens": 137,
+      "reason": "Design conditions, exceptions and institutional change",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 1891,
+      "end": 1891,
+      "tokens": 281,
+      "reason": "Design conditions, exceptions and institutional change",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 2115,
+      "end": 2115,
+      "tokens": 250,
+      "reason": "Design conditions, exceptions and institutional change",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 2177,
+      "end": 2177,
+      "tokens": 198,
+      "reason": "Design conditions, exceptions and institutional change",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 2181,
+      "end": 2181,
+      "tokens": 204,
+      "reason": "Design conditions, exceptions and institutional change",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 2245,
+      "end": 2245,
+      "tokens": 188,
+      "reason": "Design conditions, exceptions and institutional change",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 2285,
+      "end": 2285,
+      "tokens": 197,
+      "reason": "Design conditions, exceptions and institutional change",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 2333,
+      "end": 2333,
+      "tokens": 287,
+      "reason": "Design conditions, exceptions and institutional change",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 2389,
+      "end": 2389,
+      "tokens": 237,
+      "reason": "Design conditions, exceptions and institutional change",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 2423,
+      "end": 2423,
+      "tokens": 384,
+      "reason": "Design conditions, exceptions and institutional change",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 374,
+      "end": 376,
+      "tokens": 410,
+      "reason": "Alternative models, practical limits, comparative cases and divergence",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 458,
+      "end": 458,
+      "tokens": 302,
+      "reason": "Alternative models, practical limits, comparative cases and divergence",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 480,
+      "end": 480,
+      "tokens": 272,
+      "reason": "Alternative models, practical limits, comparative cases and divergence",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 512,
+      "end": 512,
+      "tokens": 182,
+      "reason": "Alternative models, practical limits, comparative cases and divergence",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 592,
+      "end": 592,
+      "tokens": 317,
+      "reason": "Alternative models, practical limits, comparative cases and divergence",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 734,
+      "end": 734,
+      "tokens": 241,
+      "reason": "Alternative models, practical limits, comparative cases and divergence",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 740,
+      "end": 740,
+      "tokens": 100,
+      "reason": "Alternative models, practical limits, comparative cases and divergence",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 938,
+      "end": 938,
+      "tokens": 117,
+      "reason": "Alternative models, practical limits, comparative cases and divergence",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 944,
+      "end": 944,
+      "tokens": 293,
+      "reason": "Alternative models, practical limits, comparative cases and divergence",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 954,
+      "end": 954,
+      "tokens": 252,
+      "reason": "Alternative models, practical limits, comparative cases and divergence",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 1472,
+      "end": 1472,
+      "tokens": 191,
+      "reason": "Alternative models, practical limits, comparative cases and divergence",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 1734,
+      "end": 1734,
+      "tokens": 329,
+      "reason": "Alternative models, practical limits, comparative cases and divergence",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 1813,
+      "end": 1813,
+      "tokens": 266,
+      "reason": "Alternative models, practical limits, comparative cases and divergence",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 2117,
+      "end": 2119,
+      "tokens": 248,
+      "reason": "Alternative models, practical limits, comparative cases and divergence",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 2135,
+      "end": 2139,
+      "tokens": 575,
+      "reason": "Alternative models, practical limits, comparative cases and divergence",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 2209,
+      "end": 2209,
+      "tokens": 195,
+      "reason": "Alternative models, practical limits, comparative cases and divergence",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 2387,
+      "end": 2387,
+      "tokens": 247,
+      "reason": "Alternative models, practical limits, comparative cases and divergence",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 394,
+      "end": 398,
+      "tokens": 246,
+      "reason": "Resolution of payoff caveat and coverage outside initial assignment",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 506,
+      "end": 506,
+      "tokens": 320,
+      "reason": "Resolution of payoff caveat and coverage outside initial assignment",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 630,
+      "end": 634,
+      "tokens": 750,
+      "reason": "Resolution of payoff caveat and coverage outside initial assignment",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 846,
+      "end": 846,
+      "tokens": 287,
+      "reason": "Resolution of payoff caveat and coverage outside initial assignment",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 920,
+      "end": 920,
+      "tokens": 248,
+      "reason": "Resolution of payoff caveat and coverage outside initial assignment",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 1470,
+      "end": 1470,
+      "tokens": 307,
+      "reason": "Resolution of payoff caveat and coverage outside initial assignment",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 2083,
+      "end": 2083,
+      "tokens": 231,
+      "reason": "Resolution of payoff caveat and coverage outside initial assignment",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 2417,
+      "end": 2417,
+      "tokens": 146,
+      "reason": "Resolution of payoff caveat and coverage outside initial assignment",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "michels-political-parties",
+      "start": 8195,
+      "end": 8197,
+      "tokens": 223,
+      "reason": "verification",
+      "question": "Does the nomination example involve the entire party?",
+      "resolution": "Only some localities are reported. Retain that limit."
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 347,
+      "end": 349,
+      "tokens": 196,
+      "reason": "verification",
+      "question": "Does routine itself establish coping?",
+      "resolution": "The preface distinguishes ordinary routines and acceptable compromises."
+    },
+    {
+      "source": "lipsky-street-level-bureaucracy",
+      "start": 357,
+      "end": 357,
+      "tokens": 48,
+      "reason": "verification",
+      "question": "Does routine itself establish coping?",
+      "resolution": "The preface distinguishes ordinary routines and acceptable compromises."
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 458,
+      "end": 458,
+      "tokens": 302,
+      "reason": "verification",
+      "question": "What does the printed numerical inconsistency affect?",
+      "resolution": "The AZW Figure 1.4 fixes the defect-defect payoff at minus 1.4 per herder. Use the figure for this game."
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 1468,
+      "end": 1468,
+      "tokens": 20,
+      "reason": "Correct case and model assumption",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "ostrom-governing-the-commons",
+      "start": 502,
+      "end": 502,
+      "tokens": 244,
+      "reason": "Correct case and model assumption",
+      "question": "",
+      "resolution": ""
+    }
+  ]
+}

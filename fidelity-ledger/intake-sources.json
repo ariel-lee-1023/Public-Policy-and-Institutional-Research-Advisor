@@ -1,0 +1,52 @@
+{
+  "sources": [
+    {
+      "id": "michels-political-parties",
+      "title": "Political Parties: A Sociological Study of the Oligarchical Tendencies of Modern Democracy",
+      "edition": "Robert Michels. Translated from the Italian by Eden and Cedar Paul. New York, Hearst’s International Library Co., 1915.",
+      "reference": "references/reference-michels-political-parties.md",
+      "raw_sha256": "3a0e6ac1ed785f187ffd80d61c0689d6b671bc5e62e772d1317eab57a872c4fb",
+      "original_sha256": "8bb7d2399a6e4be0c1cac8ba15aa9498b3478ec83a26dd58d0ec5732e6bfed68",
+      "reference_sha256": "aeeb2c8d5415507112f0f3868bd19534969fea563e88c790c19243befcceddb7",
+      "original_format": "PDF",
+      "bytes": 1130696,
+      "reading_id": "michels-political-parties",
+      "written_language": "English",
+      "tokens": 2717,
+      "lines": 21407,
+      "language": "English"
+    },
+    {
+      "id": "lipsky-street-level-bureaucracy",
+      "title": "Street-Level Bureaucracy: Dilemmas of the Individual in Public Services",
+      "edition": "Michael Lipsky. Russell Sage Foundation, 30th anniversary expanded edition, 2010.",
+      "reference": "references/reference-lipsky-street-level-bureaucracy.md",
+      "raw_sha256": "e3f30e5fb72db534af5c8b470a975563a797f1fc981d376680d520584ae2b795",
+      "original_sha256": "a401d5ada204671bbcda240fcafdea7c94563fbae6d8f31a9093dc42b7fdf9a1",
+      "reference_sha256": "90eed2ade8f2342f582dd176b082090428120bc62e707ba6ec6b145ea829b0e4",
+      "original_format": "PDF",
+      "bytes": 817527,
+      "reading_id": "lipsky-street-level-bureaucracy",
+      "written_language": "English",
+      "tokens": 2884,
+      "lines": 5531,
+      "language": "English"
+    },
+    {
+      "id": "ostrom-governing-the-commons",
+      "title": "Governing the Commons: The Evolution of Institutions for Collective Action",
+      "edition": "Elinor Ostrom. Cambridge University Press, Canto Classics edition, 2015. First published 1990.",
+      "reference": "references/reference-ostrom-governing-the-commons.md",
+      "raw_sha256": "f59a45942a7792eaf44fd25f26dcdd052810f4a33efd49ea59d6e8658fd22d5f",
+      "original_sha256": "1aa38377aed573db7cd1d3f1925cbaaa3d1ea28dcb506ef4006651c354d0b070",
+      "reference_sha256": "1dd8840e97f02d62ee25e0684460354c7773dda7fba649deb931e3a316b78999",
+      "original_format": "AZW",
+      "bytes": 854430,
+      "reading_id": "ostrom-governing-the-commons",
+      "written_language": "English",
+      "tokens": 3266,
+      "lines": 6171,
+      "language": "English"
+    }
+  ]
+}
