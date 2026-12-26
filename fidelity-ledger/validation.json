@@ -1,0 +1,44 @@
+{
+  "errors": [],
+  "warnings": [],
+  "facts": {
+    "skill_root": ".",
+    "discovery_entry": ".agents/skills/public-policy-and-institutional-research-advisor",
+    "layout": "published-repo",
+    "license": {
+      "spdx_id": "MIT",
+      "standard_text": true,
+      "copyright_notices": [
+        "Copyright (c) 2026 Ariel Lee"
+      ]
+    },
+    "master_body_tokens": 2719,
+    "master_budget": 2750,
+    "master_capabilities": 4,
+    "master_guideline": 4500,
+    "budget_kind": "advisory",
+    "references": {
+      "reference-boix-stokes-comparative-politics.md": {
+        "tokens": 10836,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 38,
+        "budget": 12547
+      },
+      "reference-kernell-logic-of-american-politics.md": {
+        "tokens": 9003,
+        "guideline": 19500,
+        "cap": 19500,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "technical",
+        "sections": 15,
+        "budget": 12196
+      }
+    },
+    "books": 2
+  }
+}

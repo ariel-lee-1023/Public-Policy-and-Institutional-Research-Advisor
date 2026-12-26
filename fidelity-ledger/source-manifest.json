@@ -1,0 +1,37 @@
+{
+  "sources": [
+    {
+      "id": "B04",
+      "title": "The Logic of American Politics",
+      "language": "English",
+      "raw_sha256": "9d4147eff00e1564be3f9f4d90d9c173d29822d4a696f3b15bd93bb5c491302c",
+      "lines": 64349,
+      "bytes": 2417394,
+      "reference_sha256": "17eec56f8ea0293f56c90b736aaa33a988e9b76d173d016a7e8cbc70bf4173ee",
+      "tokens": 9003,
+      "original_sha256": "7230fcc1a4da74c4cea0ad81868ee7df23a85ba84348823ba393b27c8cfc1e01",
+      "edition": "CQ Press 11th ed. ©2024",
+      "written_language": "English",
+      "reference": "references/reference-kernell-logic-of-american-politics.md",
+      "original_format": "PDF",
+      "reading_id": "4"
+    },
+    {
+      "id": "B05",
+      "title": "The Oxford Handbook of Comparative Politics",
+      "language": "English",
+      "raw_sha256": "8bf27ab64e98a3241e733e00130e26d99accd03ee6e2bf09fd4c3877602eac5e",
+      "lines": 30386,
+      "bytes": 3314067,
+      "reference_sha256": "48d33e27780da8754fa34592cb77d8a0f4f165626aae962e4713e389ff736a33",
+      "tokens": 10836,
+      "original_sha256": "1fd64064a6ccdbb1dac1bd3c52df9415f05b7ba224847561c41c3b1ff2320d7f",
+      "edition": "Oxford 2007",
+      "written_language": "English",
+      "reference": "references/reference-boix-stokes-comparative-politics.md",
+      "original_format": "PDF",
+      "reading_id": "5"
+    }
+  ],
+  "scope": "English study references. SHA-256 for supplied Markdown, original edition and reference. Historical source numbers retained. No books are distributed."
+}

@@ -1,0 +1,1032 @@
+{
+  "coordinates": "Inclusive one-based original Markdown lines, including apparatus. Tokens are estimates of cleaned text presented, excluding recovery displays not separately metered. See coverage-audit.md for verification scope.",
+  "sources": {
+    "4": {
+      "lines": 64349,
+      "output_budget": 9003
+    },
+    "5": {
+      "lines": 30386,
+      "output_budget": 10836
+    }
+  },
+  "reads": [
+    {
+      "source": "4",
+      "start": 1,
+      "end": 2898,
+      "tokens": 12194,
+      "reason": "initial",
+      "slice": 1,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 2899,
+      "end": 4018,
+      "tokens": 12150,
+      "reason": "initial",
+      "slice": 2,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 4019,
+      "end": 5218,
+      "tokens": 12146,
+      "reason": "initial",
+      "slice": 3,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 5219,
+      "end": 6338,
+      "tokens": 12125,
+      "reason": "initial",
+      "slice": 4,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 6339,
+      "end": 7444,
+      "tokens": 12140,
+      "reason": "initial",
+      "slice": 5,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 7445,
+      "end": 8586,
+      "tokens": 12119,
+      "reason": "initial",
+      "slice": 6,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 8587,
+      "end": 9808,
+      "tokens": 12168,
+      "reason": "initial",
+      "slice": 7,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 9809,
+      "end": 10846,
+      "tokens": 12153,
+      "reason": "initial",
+      "slice": 8,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 10847,
+      "end": 11993,
+      "tokens": 12170,
+      "reason": "initial",
+      "slice": 9,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 11994,
+      "end": 13170,
+      "tokens": 12143,
+      "reason": "initial",
+      "slice": 10,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 13171,
+      "end": 14360,
+      "tokens": 12162,
+      "reason": "initial",
+      "slice": 11,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 14361,
+      "end": 15543,
+      "tokens": 12141,
+      "reason": "initial",
+      "slice": 12,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 15544,
+      "end": 16747,
+      "tokens": 12165,
+      "reason": "initial",
+      "slice": 13,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 16748,
+      "end": 17861,
+      "tokens": 12131,
+      "reason": "initial",
+      "slice": 14,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 17862,
+      "end": 19086,
+      "tokens": 12140,
+      "reason": "initial",
+      "slice": 15,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 19087,
+      "end": 20170,
+      "tokens": 12122,
+      "reason": "initial",
+      "slice": 16,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 20171,
+      "end": 21304,
+      "tokens": 12165,
+      "reason": "initial",
+      "slice": 17,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 21305,
+      "end": 22477,
+      "tokens": 12162,
+      "reason": "initial",
+      "slice": 18,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 22478,
+      "end": 23543,
+      "tokens": 12171,
+      "reason": "initial",
+      "slice": 19,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 23544,
+      "end": 24878,
+      "tokens": 12126,
+      "reason": "initial",
+      "slice": 20,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 24879,
+      "end": 25946,
+      "tokens": 12125,
+      "reason": "initial",
+      "slice": 21,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 25947,
+      "end": 27154,
+      "tokens": 12123,
+      "reason": "initial",
+      "slice": 22,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 27155,
+      "end": 28439,
+      "tokens": 12156,
+      "reason": "initial",
+      "slice": 23,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 28440,
+      "end": 29459,
+      "tokens": 12119,
+      "reason": "initial",
+      "slice": 24,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 29460,
+      "end": 30602,
+      "tokens": 12129,
+      "reason": "initial",
+      "slice": 25,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 30603,
+      "end": 31803,
+      "tokens": 12099,
+      "reason": "initial",
+      "slice": 26,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 31804,
+      "end": 32873,
+      "tokens": 12154,
+      "reason": "initial",
+      "slice": 27,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 32874,
+      "end": 34037,
+      "tokens": 12144,
+      "reason": "initial",
+      "slice": 28,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 34038,
+      "end": 35143,
+      "tokens": 12108,
+      "reason": "initial",
+      "slice": 29,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 35144,
+      "end": 36227,
+      "tokens": 12168,
+      "reason": "initial",
+      "slice": 30,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 36228,
+      "end": 37287,
+      "tokens": 12112,
+      "reason": "initial",
+      "slice": 31,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 37288,
+      "end": 38407,
+      "tokens": 12164,
+      "reason": "initial",
+      "slice": 32,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 38408,
+      "end": 39385,
+      "tokens": 12154,
+      "reason": "initial",
+      "slice": 33,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 39386,
+      "end": 40781,
+      "tokens": 12130,
+      "reason": "initial",
+      "slice": 34,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 40782,
+      "end": 41853,
+      "tokens": 12141,
+      "reason": "initial",
+      "slice": 35,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 41854,
+      "end": 42950,
+      "tokens": 12172,
+      "reason": "initial",
+      "slice": 36,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 42951,
+      "end": 44088,
+      "tokens": 12149,
+      "reason": "initial",
+      "slice": 37,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 44089,
+      "end": 45176,
+      "tokens": 12155,
+      "reason": "initial",
+      "slice": 38,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 45177,
+      "end": 46248,
+      "tokens": 12123,
+      "reason": "initial",
+      "slice": 39,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 46249,
+      "end": 47310,
+      "tokens": 12141,
+      "reason": "initial",
+      "slice": 40,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 47311,
+      "end": 48578,
+      "tokens": 12177,
+      "reason": "initial",
+      "slice": 41,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 48579,
+      "end": 49798,
+      "tokens": 12235,
+      "reason": "initial",
+      "slice": 42,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 49799,
+      "end": 51878,
+      "tokens": 12201,
+      "reason": "initial",
+      "slice": 43,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 51879,
+      "end": 53838,
+      "tokens": 12208,
+      "reason": "initial",
+      "slice": 44,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 53839,
+      "end": 56464,
+      "tokens": 12124,
+      "reason": "initial",
+      "slice": 45,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 56465,
+      "end": 59254,
+      "tokens": 12098,
+      "reason": "initial",
+      "slice": 46,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 59255,
+      "end": 62448,
+      "tokens": 12227,
+      "reason": "initial",
+      "slice": 47,
+      "reader": "Codex"
+    },
+    {
+      "source": "4",
+      "start": 62449,
+      "end": 64349,
+      "tokens": 8133,
+      "reason": "initial",
+      "slice": 48,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 1,
+      "end": 780,
+      "tokens": 12131,
+      "reason": "initial",
+      "slice": 1,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 781,
+      "end": 1068,
+      "tokens": 12231,
+      "reason": "initial",
+      "slice": 2,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 1069,
+      "end": 1563,
+      "tokens": 12108,
+      "reason": "initial",
+      "slice": 3,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 1564,
+      "end": 2080,
+      "tokens": 12179,
+      "reason": "initial",
+      "slice": 4,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 2081,
+      "end": 2439,
+      "tokens": 12033,
+      "reason": "initial",
+      "slice": 5,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 2440,
+      "end": 2879,
+      "tokens": 12186,
+      "reason": "initial",
+      "slice": 6,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 2880,
+      "end": 3347,
+      "tokens": 12043,
+      "reason": "initial",
+      "slice": 7,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 3348,
+      "end": 3883,
+      "tokens": 12205,
+      "reason": "initial",
+      "slice": 8,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 3884,
+      "end": 4133,
+      "tokens": 12141,
+      "reason": "initial",
+      "slice": 9,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 4134,
+      "end": 4644,
+      "tokens": 12220,
+      "reason": "initial",
+      "slice": 10,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 4645,
+      "end": 5418,
+      "tokens": 12193,
+      "reason": "initial",
+      "slice": 11,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 5419,
+      "end": 5912,
+      "tokens": 12136,
+      "reason": "initial",
+      "slice": 12,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 5913,
+      "end": 6310,
+      "tokens": 12223,
+      "reason": "initial",
+      "slice": 13,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 6311,
+      "end": 6684,
+      "tokens": 12227,
+      "reason": "initial",
+      "slice": 14,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 6685,
+      "end": 7110,
+      "tokens": 12170,
+      "reason": "initial",
+      "slice": 15,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 7111,
+      "end": 7366,
+      "tokens": 12224,
+      "reason": "initial",
+      "slice": 16,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 7367,
+      "end": 7676,
+      "tokens": 12034,
+      "reason": "initial",
+      "slice": 17,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 7677,
+      "end": 8070,
+      "tokens": 12172,
+      "reason": "initial",
+      "slice": 18,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 8071,
+      "end": 8492,
+      "tokens": 12171,
+      "reason": "initial",
+      "slice": 19,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 8493,
+      "end": 9016,
+      "tokens": 11983,
+      "reason": "initial",
+      "slice": 20,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 9017,
+      "end": 9262,
+      "tokens": 12180,
+      "reason": "initial",
+      "slice": 21,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 9263,
+      "end": 9734,
+      "tokens": 11975,
+      "reason": "initial",
+      "slice": 22,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 9735,
+      "end": 10284,
+      "tokens": 12116,
+      "reason": "initial",
+      "slice": 23,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 10285,
+      "end": 10664,
+      "tokens": 12159,
+      "reason": "initial",
+      "slice": 24,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 10665,
+      "end": 11158,
+      "tokens": 12082,
+      "reason": "initial",
+      "slice": 25,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 11159,
+      "end": 11446,
+      "tokens": 12153,
+      "reason": "initial",
+      "slice": 26,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 11447,
+      "end": 11844,
+      "tokens": 12096,
+      "reason": "initial",
+      "slice": 27,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 11845,
+      "end": 12304,
+      "tokens": 12178,
+      "reason": "initial",
+      "slice": 28,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 12305,
+      "end": 12626,
+      "tokens": 12160,
+      "reason": "initial",
+      "slice": 29,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 12627,
+      "end": 13035,
+      "tokens": 12193,
+      "reason": "initial",
+      "slice": 30,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 13036,
+      "end": 13427,
+      "tokens": 12224,
+      "reason": "initial",
+      "slice": 31,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 13428,
+      "end": 13933,
+      "tokens": 12160,
+      "reason": "initial",
+      "slice": 32,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 13934,
+      "end": 14361,
+      "tokens": 12096,
+      "reason": "initial",
+      "slice": 33,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 14362,
+      "end": 14737,
+      "tokens": 12226,
+      "reason": "initial",
+      "slice": 34,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 14738,
+      "end": 15179,
+      "tokens": 12216,
+      "reason": "initial",
+      "slice": 35,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 15180,
+      "end": 15551,
+      "tokens": 12159,
+      "reason": "initial",
+      "slice": 36,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 15552,
+      "end": 16173,
+      "tokens": 12223,
+      "reason": "initial",
+      "slice": 37,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 16174,
+      "end": 16458,
+      "tokens": 12209,
+      "reason": "initial",
+      "slice": 38,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 16459,
+      "end": 16969,
+      "tokens": 12199,
+      "reason": "initial",
+      "slice": 39,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 16970,
+      "end": 17477,
+      "tokens": 12088,
+      "reason": "initial",
+      "slice": 40,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 17478,
+      "end": 17925,
+      "tokens": 12241,
+      "reason": "initial",
+      "slice": 41,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 17926,
+      "end": 18341,
+      "tokens": 12111,
+      "reason": "initial",
+      "slice": 42,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 18342,
+      "end": 18877,
+      "tokens": 12178,
+      "reason": "initial",
+      "slice": 43,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 18878,
+      "end": 19397,
+      "tokens": 12232,
+      "reason": "initial",
+      "slice": 44,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 19398,
+      "end": 19849,
+      "tokens": 12158,
+      "reason": "initial",
+      "slice": 45,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 19850,
+      "end": 20432,
+      "tokens": 12060,
+      "reason": "initial",
+      "slice": 46,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 20433,
+      "end": 20710,
+      "tokens": 12025,
+      "reason": "initial",
+      "slice": 47,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 20711,
+      "end": 21389,
+      "tokens": 11919,
+      "reason": "initial",
+      "slice": 48,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 21390,
+      "end": 21651,
+      "tokens": 12133,
+      "reason": "initial",
+      "slice": 49,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 21652,
+      "end": 22560,
+      "tokens": 12214,
+      "reason": "initial",
+      "slice": 50,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 22561,
+      "end": 23044,
+      "tokens": 12109,
+      "reason": "initial",
+      "slice": 51,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 23045,
+      "end": 23413,
+      "tokens": 12213,
+      "reason": "initial",
+      "slice": 52,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 23414,
+      "end": 23932,
+      "tokens": 12202,
+      "reason": "initial",
+      "slice": 53,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 23933,
+      "end": 24568,
+      "tokens": 12224,
+      "reason": "initial",
+      "slice": 54,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 24569,
+      "end": 25082,
+      "tokens": 12018,
+      "reason": "initial",
+      "slice": 55,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 25083,
+      "end": 25593,
+      "tokens": 12176,
+      "reason": "initial",
+      "slice": 56,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 25594,
+      "end": 25970,
+      "tokens": 12153,
+      "reason": "initial",
+      "slice": 57,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 25971,
+      "end": 26402,
+      "tokens": 12127,
+      "reason": "initial",
+      "slice": 58,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 26403,
+      "end": 27088,
+      "tokens": 12192,
+      "reason": "initial",
+      "slice": 59,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 27089,
+      "end": 27760,
+      "tokens": 12214,
+      "reason": "initial",
+      "slice": 60,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 27761,
+      "end": 28197,
+      "tokens": 12217,
+      "reason": "initial",
+      "slice": 61,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 28198,
+      "end": 29003,
+      "tokens": 12229,
+      "reason": "initial",
+      "slice": 62,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 29004,
+      "end": 29863,
+      "tokens": 12228,
+      "reason": "initial",
+      "slice": 63,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 29864,
+      "end": 30371,
+      "tokens": 12206,
+      "reason": "initial",
+      "slice": 64,
+      "reader": "Codex"
+    },
+    {
+      "source": "5",
+      "start": 30372,
+      "end": 30386,
+      "tokens": 353,
+      "reason": "initial",
+      "slice": 65,
+      "reader": "Codex"
+    }
+  ]
+}

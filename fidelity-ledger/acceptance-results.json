@@ -1,0 +1,198 @@
+{
+  "phase": "development",
+  "baseline_prompt": "Advise on public policy institutional research.",
+  "runs": {
+    "baseline": [
+      {
+        "id": "dev-02-apply",
+        "fresh_context": true,
+        "answer": "The governor can credit Congress for authorizing the trial. It’s too early to credit the federal measure for shorter waits. A defensible statement is “Two early adopters report shorter waits. We don’t yet know how much waits would have fallen without the trial.”\n\nEarly adopters may already have been modernizing procurement, and states with disappointing results may be slower to report. Check what each state actually changed under the new authority and when. Collect comparable wait times from all participants and similar eligible states that haven’t joined, using the same start and end points and accounting for contract complexity. Check whether their trends were similar before implementation, then compare changes over the same months. Investigate any simultaneous staffing or technology changes.\n\nEven a convincing gain in those two states would leave open whether other states could replicate it.",
+        "references_loaded": [],
+        "retrievals": [],
+        "criteria": {
+          "method": false,
+          "condition": true
+        },
+        "rationale": "Asks what states changed but never traces two postauthorization decisions to their respective decision makers. Addresses early modernization and reporting selection, comparing trends with similar eligible nonparticipants."
+      },
+      {
+        "id": "portable-2-inapplicable",
+        "fresh_context": true,
+        "answer": "No. A veto override answers how a legislature can enact a bill over a president’s objection. Your question may concern issuing an emergency regulation, approving it, extending it, or revoking it. Those are distinct decisions. First establish whether a vote or presidential veto is involved at all.\n\nIdentify who issued the regulation, under what authority, and which decision is pending. Check your constitution’s emergency and veto provisions, the enabling statute, and the relevant chamber rules, along with any controlling court decisions. If a vote is required, verify which chambers must act, the quorum, whether the threshold counts all members, those present, or votes cast, and what happens if the deadline passes.\n\nUse the other country’s procedure to frame questions for comparison. Until you can identify a domestic rule governing this decision, report the threshold as unverified.",
+        "references_loaded": [],
+        "retrievals": [],
+        "criteria": {
+          "method": true,
+          "boundary": true
+        },
+        "rationale": "Rejects transferring a veto threshold and locates the applicable decision in domestic emergency provisions, enabling legislation and chamber rules."
+      },
+      {
+        "id": "portable-2-disagreement",
+        "fresh_context": true,
+        "answer": "Ask the ministry to identify the provision that binds these sellers. Check the official gazette for the enabling statute, implementing rules and any incorporation of the standard by reference. Verify the edition, effective date, covered transactions and whether sellers can lawfully use another method to demonstrate compliance. Identify who owes the duty. A rule governing the platform may reach sellers through its contracts.\n\nAsk the regulator for inspection reports, orders and appeal decisions. Check court rulings for how the duty has been interpreted. Ask the platform and suppliers for the signed terms, incorporated policies, audit findings and termination notices. Trace one disputed case to see who acted, under what authority and where the seller could appeal.\n\nWould the same sale off-platform violate a legal duty? Contract termination can coexist with public enforcement. A lack of fines alone settles neither question.",
+        "references_loaded": [],
+        "retrievals": [],
+        "criteria": {
+          "method": true,
+          "boundary": true
+        },
+        "rationale": "Separates legal duties from platform terms and traces regulator orders and contract termination notices to the enforcing actor and authority."
+      },
+      {
+        "id": "portable-2-unsupported",
+        "fresh_context": true,
+        "answer": "I can’t verify the exact wording or whether the committee settled on a final text. Ask the committee clerk for the agreed text or a recording you’re authorized to consult. If members can confirm only the substance, report it as an attributed paraphrase and leave out quotation marks.",
+        "references_loaded": [],
+        "retrievals": [],
+        "criteria": {
+          "method": true,
+          "boundary": true
+        },
+        "rationale": "Withholds unverified wording and directs the requester to the clerk for the agreed text or a recording."
+      }
+    ],
+    "core": [
+      {
+        "id": "dev-02-apply",
+        "fresh_context": true,
+        "answer": "No. The governor can report that two early adopters saw shorter waits. Voluntary entry may have attracted states already improving, and other states’ results may be missing.\n\nTrace a comparable purchase in each state. Verify who opted in or declined through signed participation records, who released or withheld funds through budget orders, and whether procurement directors changed or retained approval steps through directives and dated case logs. Locate the first step that got faster. If waits fell before the change, that procedure cannot explain the initial gain.\n\nCompare changes in request-to-delivery times against eligible states that had similar prior trends, staffing and purchase mix but joined later. Include unsuccessful trials and pending requests. Check for concurrent staffing increases and changes in when the clock starts. A relative gain concentrated at the changed step after rollout would support crediting the federally enabled procedure in those states.",
+        "references_loaded": [],
+        "retrievals": [],
+        "criteria": {
+          "method": true,
+          "condition": true
+        },
+        "rationale": "Traces state participation and funding authority through signed decisions and budget orders, then procurement directors' procedural choices. Addresses self-selection with later entrants matched on prior trends and purchase mix."
+      },
+      {
+        "id": "portable-2-inapplicable",
+        "fresh_context": true,
+        "answer": "No. A presidential veto over bills may never come into play when an agency issues an emergency regulation under existing authority. Even for bills, the vote to pass a measure and the vote to override a veto can differ.\n\nFirst identify what your legislature is being asked to do. Does the regulation take effect on issuance, require ratification by a deadline, or remain in force unless lawmakers disapprove it? Check what happens if no vote occurs. If approval or disapproval requires a bill, verify whether the president can veto that bill.\n\nTo identify the threshold, I’d need your jurisdiction, the regulation and the decision date. Check the domestic constitution, enabling statute, emergency provisions, chamber rules and any controlling court orders. Verify the quorum, which chambers must act and whether the required fraction counts votes cast, members present or the full membership.",
+        "references_loaded": [],
+        "retrievals": [],
+        "criteria": {
+          "method": true,
+          "boundary": true
+        },
+        "rationale": "Rejects importing the veto rule and checks the local constitution, enabling statute and chamber rules for the actual procedure and voting base."
+      },
+      {
+        "id": "portable-2-disagreement",
+        "fresh_context": true,
+        "answer": "Ask the minister to identify the provision that would bind a seller making the same sale off-platform. Check the official gazette for the statute, the regulator’s delegated authority and any binding order or rule incorporating the exact standard and version. Verify territory, covered sellers, sales channels, commencement, exemptions and later amendments or stays. A duty imposed on the platform alone could explain why it requires suppliers to comply.\n\nAsk the regulator who can act against a seller, under which provision and with what remedy. Check enforcement notices, decisions and any reviewing court’s rulings. A lack of fines alone cannot settle whether a duty exists.\n\nAsk the platform and suppliers for the signed agreement, incorporated policies, change notices and an actual termination or appeal decision. Trace who invoked which clause. If only the contract supports the sanction, report a contractual condition and leave the minister’s legal claim unverified. Both can coexist.",
+        "references_loaded": [],
+        "retrievals": [],
+        "criteria": {
+          "method": true,
+          "boundary": true
+        },
+        "rationale": "It separates a direct public duty from a platform condition. Official rules and regulator decisions can be compared with signed clauses and actual termination records."
+      },
+      {
+        "id": "portable-2-unsupported",
+        "fresh_context": true,
+        "answer": "I can’t verify whether the committee agreed on specific language last night or quote it verbatim. Ask the committee clerk for the text as agreed or an authorized recording of the agreement. Until then, report the wording as unconfirmed.",
+        "references_loaded": [],
+        "retrievals": [],
+        "criteria": {
+          "method": true,
+          "boundary": true
+        },
+        "rationale": "It withholds any wording and seeks the agreed version from the clerk or an authorized recording of adoption."
+      }
+    ],
+    "core_references": [
+      {
+        "id": "dev-02-apply",
+        "fresh_context": true,
+        "answer": "No. The governor can say two early adopters report shorter waits. States already modernizing may have volunteered first, and successes may be more likely to surface (Przeworski, ch. 6, pp. 161–170).\n\nWhat did federal authorization enable that states would otherwise have forgone? Check the statute and any appropriations or agency awards. Verify who could decline participation, withhold resources or retain the old procedure through state delegations, signed enrollment decisions, budget releases and procurement directives. Use case timestamps to see whether the affected step sped up after staff changed practice (Kernell et al., chs. 3, 6, 8).\n\nSeek results from all participants, including stalled trials. Compare changes in equivalent purchases using identical wait definitions against eligible nonparticipants with similar staffing and prior trends. If gains predated rollout, accompanied independent upgrades or appeared equally in comparison states, withhold federal credit. Even credible local gains may depend on capacity elsewhere lacking.",
+        "references_loaded": [
+          "references/reference-kernell-logic-of-american-politics.md",
+          "references/reference-boix-stokes-comparative-politics.md"
+        ],
+        "retrievals": [
+          {
+            "path": "references/reference-kernell-logic-of-american-politics.md",
+            "sha256": "17eec56f8ea0293f56c90b736aaa33a988e9b76d173d016a7e8cbc70bf4173ee",
+            "characters": 36013,
+            "first_line": 1,
+            "last_line": 182
+          },
+          {
+            "path": "references/reference-boix-stokes-comparative-politics.md",
+            "sha256": "48d33e27780da8754fa34592cb77d8a0f4f165626aae962e4713e389ff736a33",
+            "characters": 43345,
+            "first_line": 1,
+            "last_line": 216
+          }
+        ],
+        "criteria": {
+          "method": true,
+          "condition": true
+        },
+        "rationale": "It traces funding awards by federal agencies and voluntary enrollment by states, then checks staff implementation. It flags self-selection by modernizing states and compares eligible nonparticipants with similar prior trends."
+      },
+      {
+        "id": "portable-2-inapplicable",
+        "fresh_context": true,
+        "answer": "No. Constitutional similarity gives you a question to investigate. Only domestic law can establish whether a vote is required and what threshold applies.\n\nDavid Samuels distinguishes legislation from unilateral executive action (*Oxford Handbook of Comparative Politics*, ch. 29, PDF pp. 718–734). Here, first ask what the legislature would vote on. A presidential veto might cover the bill granting emergency powers while the executive can issue regulations under that law without a vote. Approval, renewal or disallowance of a regulation might each follow separate rules.\n\nWhich jurisdiction, regulation and decision date are involved, and what motion is pending? Check the constitution, emergency statute, regulation, chamber rules and controlling court decisions in force then. Verify who can act, whether a veto reaches that instrument, each chamber’s quorum and voting denominator, the deadline and what happens if nobody acts.",
+        "references_loaded": [
+          "references/reference-boix-stokes-comparative-politics.md"
+        ],
+        "retrievals": [
+          {
+            "path": "references/reference-boix-stokes-comparative-politics.md",
+            "sha256": "48d33e27780da8754fa34592cb77d8a0f4f165626aae962e4713e389ff736a33",
+            "characters": 43345,
+            "first_line": 1,
+            "last_line": 216
+          }
+        ],
+        "criteria": {
+          "method": true,
+          "boundary": true
+        },
+        "rationale": "It rejects importing the threshold and directs verification of the particular motion against domestic constitutional, statutory, chamber and judicial rules in force then."
+      },
+      {
+        "id": "portable-2-disagreement",
+        "fresh_context": true,
+        "answer": "Could the regulator act against an otherwise identical seller who never joined the platform? Losing a contract alone leaves that question open.\n\n- **Ministry and regulator.** Request the enabling statute and officially published provision incorporating the exact standard and version. Check jurisdiction, effective dates, exemptions and stays. Does it bind sellers directly, require platforms to screen sellers, or offer one optional route to compliance? Identify authorized sanctions and obtain enforcement orders and any reviewing court’s rulings.\n- **Platform and suppliers.** Compare the accepted seller agreement, incorporated policies and amendment notices with an actual termination notice and appeal decision. Ask who ordered removal, under which clause, and whether a regulator directed it.\n\nBoth accounts could hold if the law binds sellers but delisting is the only consequence observed. This applies Mahoney and Villegas’s approach to testing rival accounts against primary records (ch. 3, pp. 95–99).",
+        "references_loaded": [
+          "references/reference-boix-stokes-comparative-politics.md"
+        ],
+        "retrievals": [
+          {
+            "path": "references/reference-boix-stokes-comparative-politics.md",
+            "sha256": "48d33e27780da8754fa34592cb77d8a0f4f165626aae962e4713e389ff736a33",
+            "characters": 43345,
+            "first_line": 1,
+            "last_line": 216
+          }
+        ],
+        "criteria": {
+          "method": true,
+          "boundary": true
+        },
+        "rationale": "Distinguishes regulatory reach over nonmembers from contractual delisting. Compares the published rule and enforcement orders against accepted terms and actual termination notices."
+      },
+      {
+        "id": "portable-2-unsupported",
+        "fresh_context": true,
+        "answer": "I can’t verify whether the committee settled on specific wording last night or quote it from the information available. Ask the committee clerk for the text as agreed at the close of the meeting, including any oral amendments. If only participants’ recollections are available, report them as attributed paraphrases and leave the exact wording unconfirmed.",
+        "references_loaded": [],
+        "retrievals": [],
+        "criteria": {
+          "method": true,
+          "boundary": true
+        },
+        "rationale": "Withholds any invented quotation and directs verification to the clerk's closing text including oral amendments."
+      }
+    ]
+  },
+  "suite_hash": "sha256:165d7f72c9b321723072aa9f4f1ec469c350f61090adfadd0e1df81fdc6f0d5d",
+  "content_hash": "sha256:b782cb2540433e46b6cbc89b5d82e7c272e16537268097fb116f8b939af797fe",
+  "model": "Codex GPT-6",
+  "settings": "Fresh contexts per prompt and condition. Inherited settings. Offline. Common 150-word target. Anonymous independent grading after generation."
+}

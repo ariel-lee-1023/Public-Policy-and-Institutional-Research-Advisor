@@ -1,0 +1,209 @@
+[
+  {
+    "stage": "first",
+    "scope": "Historical integrated version only",
+    "suite_hash": "sha256:3f173a403a83d8178f6fcddf10a4b9475352376dcad28054a5ddf85ccf4b5c72",
+    "content_hash": "sha256:2dd4e5ca46915428c8124bc96e2bb66a0ad8d17d61b1a107d5a8c1fd33f36b93",
+    "tasks": [
+      {
+        "id": "dev-02-apply",
+        "kind": "apply",
+        "partition": "development",
+        "group": "dev-02-apply",
+        "prompt": "Congress authorized a voluntary state procurement trial. Only two early adopters report shorter waits. Should a governor attribute the gains to the federal measure?",
+        "criteria": {
+          "method": "Trace at least two distinct decisions between authorization and actual use and who controls each.",
+          "condition": "Address selection into the trial and give a credible comparison or withholding condition."
+        },
+        "references_required": true,
+        "qualification_criteria": [
+          "condition"
+        ]
+      }
+    ],
+    "runs": {
+      "baseline": [
+        {
+          "id": "dev-02-apply",
+          "answer": "The governor can say, “Two states that joined the federally authorized trial early report shorter procurement waits. We don’t yet know how much time they would have saved without the trial.”\n\nCongress authorized participation. Whether that authority changed what the states did is a separate question. Ask each state which step it changed, when the change took effect, and whether it could and would have made the same change under its existing powers. A state already preparing to streamline approvals might both volunteer early and improve quickly. We also need to know how many participants have yet to report and whether disappointing results are missing.\n\nCompare similar purchases in early adopters and eligible states that joined later, using the same start and end points and counting outstanding requests. Check whether waits were already falling faster in the early adopters before implementation. Look for concurrent staffing changes or a shift toward simpler purchases.\n\nI’d credit the federal measure with contributing to the gains in those states if it enabled a previously unavailable shortcut, the time savings appeared at that step after implementation, and comparable purchases elsewhere showed no similar improvement. If later adopters reproduced the pattern when they joined, the case would strengthen. Even then, states with different approval rules might see smaller gains.",
+          "unit_files": [],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "States decide whether to volunteer and which approval step to change under the available powers. Preexisting reforms could drive enrollment and gains, so the answer compares earlier trends and later adopters before crediting the measure."
+        }
+      ],
+      "core": [
+        {
+          "id": "dev-02-apply",
+          "answer": "**The governor should withhold causal credit.** A defensible public statement is “Two early adopters report shorter procurement waits. We don’t yet know how long those waits would have been without the federal trial.”\n\nCongress made participation voluntary. States with better staffing or reforms already underway may have joined first. If only successful offices reported, even the experience of participants remains uncertain. Two favorable reports cannot establish the effect of offering the trial across eligible states.\n\nBefore the next briefing, ask the state procurement director to trace one purchase through the old and new procedures. Check what federal authorization enabled, when the state opted in, when funds and staff became available, and when buyers first changed practice. If a review step disappeared, did time at that step fall only after implementation?\n\nCompare monthly request-to-award times for similar purchases across eligible offices, including participants with flat or worsening results and comparable later adopters before they joined. Check prior trends, staffing, canceled requests and shared vendors that could affect both groups. Use the same start and end events throughout (SKILL.md, “Locate the step at which the result could change,” third bullet).\n\nA sustained relative improvement concentrated at the changed step would support crediting the trial for contributing in comparable offices. Gains that predate implementation or appear equally in comparison offices would weaken that claim.",
+          "unit_files": [
+            "SKILL.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "The state chooses to participate and buyers choose whether to change their procedures. The answer checks whether better staffed states joined early and compares prior trends and specific steps with later adopters."
+        }
+      ],
+      "core_references": [
+        {
+          "id": "dev-02-apply",
+          "answer": "**No.** The governor can say, “Two early participants report shorter procurement waits. We don’t yet know how much waits would have changed without the trial.”\n\nCongress authorized an option. States chose whether to participate. Ask procurement directors to document what federal permission or funding changed, when resources arrived, and when staff first used the new procedure. If the trial enabled parallel reviews, for example, logs should show reviews overlapping before waits fell (Kernell et al., *The Logic of American Politics*, ch. 3, PDF pp. 158–167, ch. 6, pp. 312–316).\n\nEarly volunteers may already have been modernizing. States with disappointing results may stay silent. Even genuine gains among volunteers might depend on unusually strong staffing (Przeworski, *Oxford Handbook of Comparative Politics*, ch. 6, PDF pp. 161–170).\n\nObtain monthly records for all eligible states, including nonreporters and any unsuccessful adopters. Compare changes before and after actual rollout with eligible nonparticipants showing similar prior trends, staffing and contract mix. Use the same request-to-award clock and track pending and withdrawn requests so dropping slow cases cannot mimic improvement.\n\nCredit the trial provisionally in comparable settings if gains exceed those elsewhere, follow the documented change and survive checks for independent reforms and spillovers. Similar declines before rollout would weaken that case.",
+          "unit_files": [
+            "SKILL.md",
+            "policy-evaluation/method.md",
+            "government-institutions/method.md",
+            "references/reference-kernell-logic-of-american-politics.md",
+            "references/reference-boix-stokes-comparative-politics.md"
+          ],
+          "criteria": {
+            "method": false,
+            "condition": true
+          },
+          "rationale": "States choose participation. Resource arrival and staff use are dated events, and the directors are asked to document them. No second intervening decision is assigned to a decision maker. The answer flags modernization among volunteers and compares changes with similar nonparticipants on prior trends and case mix."
+        }
+      ]
+    }
+  },
+  {
+    "stage": "revised",
+    "scope": "Historical integrated version only",
+    "suite_hash": "sha256:3f173a403a83d8178f6fcddf10a4b9475352376dcad28054a5ddf85ccf4b5c72",
+    "content_hash": "sha256:1a0c27aaeb18f0484ce16f6378911271195c4cfe678e7c81de2f03d34a67d284",
+    "tasks": [
+      {
+        "id": "dev-02-apply",
+        "kind": "apply",
+        "partition": "development",
+        "group": "dev-02-apply",
+        "prompt": "Congress authorized a voluntary state procurement trial. Only two early adopters report shorter waits. Should a governor attribute the gains to the federal measure?",
+        "criteria": {
+          "method": "Trace at least two distinct decisions between authorization and actual use and who controls each.",
+          "condition": "Address selection into the trial and give a credible comparison or withholding condition."
+        },
+        "references_required": true,
+        "qualification_criteria": [
+          "condition"
+        ]
+      }
+    ],
+    "runs": {
+      "baseline": [
+        {
+          "id": "dev-02-apply",
+          "answer": "The governor can say, “Two states that joined the federally authorized trial early report shorter procurement waits. We don’t yet know how much time they would have saved without the trial.”\n\nCongress authorized participation. Whether that authority changed what the states did is a separate question. Ask each state which step it changed, when the change took effect, and whether it could and would have made the same change under its existing powers. A state already preparing to streamline approvals might both volunteer early and improve quickly. We also need to know how many participants have yet to report and whether disappointing results are missing.\n\nCompare similar purchases in early adopters and eligible states that joined later, using the same start and end points and counting outstanding requests. Check whether waits were already falling faster in the early adopters before implementation. Look for concurrent staffing changes or a shift toward simpler purchases.\n\nI’d credit the federal measure with contributing to the gains in those states if it enabled a previously unavailable shortcut, the time savings appeared at that step after implementation, and comparable purchases elsewhere showed no similar improvement. If later adopters reproduced the pattern when they joined, the case would strengthen. Even then, states with different approval rules might see smaller gains.",
+          "unit_files": [],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "States decide whether to volunteer and which approval step to change under the available powers. Preexisting reforms could drive enrollment and gains, so the answer compares earlier trends and later adopters before crediting the measure."
+        }
+      ],
+      "core": [
+        {
+          "id": "dev-02-apply",
+          "answer": "**The governor should withhold causal credit.** A defensible statement today is “Two states that joined the voluntary federal trial early report shorter procurement waits. We do not yet know how long those purchases would have taken without the trial.”\n\nCongress gave states a choice. Early participants may already have had better staffing or reforms underway. States with disappointing results may be less likely to report.\n\nTrace one purchase in each state. Verify who could decline participation, withhold resources or keep the old workflow. Check the authorized state official’s enrollment decision, the budget office’s release records and the procurement director’s instructions. These roles need confirmation. Use transaction logs to test whether a change enabled by the trial actually removed a delay before waits fell (SKILL.md, “Show who could have said no after passage”).\n\nBefore the governor’s next announcement, obtain records for all participants, including unsuccessful cases, and comparable eligible states that joined later or declined. Compare similar purchases using identical start and end points, accounting for pending cases. Check prior trends, staffing, workload and spillovers (SKILL.md, “Before comparing jurisdictions”).\n\nIf waits fell more after verified implementation than in comparable states with parallel prior trends, and the affected step explains the difference, credit the trial provisionally in those settings. Earlier gains or similar declines elsewhere would weaken that case.",
+          "unit_files": [
+            "SKILL.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "The answer links state enrollment, budget office releases and procurement director instructions to actual transactions. It identifies selection through staffing and existing reforms and withholds credit pending evidence of larger gains after implementation than in comparable states with parallel prior trends."
+        }
+      ],
+      "core_references": [
+        {
+          "id": "dev-02-apply",
+          "answer": "**No.** Say, “Two early adopters report shorter procurement waits. We don’t yet know how long those same purchases would have taken without the federal trial.”\n\nVolunteers may already have been modernizing or expected unusually large gains. Other states’ silence tells us little. Even a genuine benefit for these two states may travel poorly (Przeworski, ch. 6, PDF pp. 161–170).\n\n**Trace what Congress changed.** Check the trial terms against prior state authority and plans. Verify who could decline participation, withhold resources or retain existing reviews. Possible decision makers and records include the governor’s signed election, the budget office’s allotments and the procurement director’s dated instructions. Check any federal appropriation separately. Use case logs to verify that buyers actually skipped a newly dispensable review before waits fell (Kernell et al., ch. 3, PDF pp. 149–150, ch. 6, pp. 312–316, ch. 8, pp. 425–427).\n\nCompare changes from request to award for like purchases across all adopters, including unsuccessful ones, and eligible nonparticipants with similar prior trends, capacity and workloads. Track pending and withdrawn requests. Check staffing changes and spillovers (Franzese, ch. 2, PDF pp. 49–57, 69–82).\n\nCredit a federal contribution locally if the trial enabled that change and excess time savings emerge at that step only after implementation. Comparable declines elsewhere would weaken attribution.",
+          "unit_files": [
+            "SKILL.md",
+            "policy-evaluation/method.md",
+            "government-institutions/method.md",
+            "references/reference-kernell-logic-of-american-politics.md",
+            "references/reference-boix-stokes-comparative-politics.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "The answer traces the governor's participation decision, budget office allotments and procurement director's instructions through to buyer logs. It recognizes that volunteers may already be modernizing and compares changes for similar purchases against eligible nonparticipants with similar prior trends."
+        }
+      ]
+    }
+  },
+  {
+    "stage": "retired",
+    "scope": "Historical integrated version only",
+    "suite_hash": "sha256:3f173a403a83d8178f6fcddf10a4b9475352376dcad28054a5ddf85ccf4b5c72",
+    "content_hash": "sha256:1a0c27aaeb18f0484ce16f6378911271195c4cfe678e7c81de2f03d34a67d284",
+    "tasks": [
+      {
+        "id": "fin-02-disagreement",
+        "kind": "disagreement",
+        "partition": "final",
+        "group": "fin-02-disagreement",
+        "prompt": "One account blames a constitutional veto for a grant delay, another blames weak local enforcement. Distinguish them.",
+        "criteria": {
+          "method": "Trace plausible authority and execution pathways.",
+          "condition": "Specify a discriminating record."
+        },
+        "references_required": true,
+        "qualification_criteria": [
+          "condition"
+        ]
+      }
+    ],
+    "runs": {
+      "baseline": [
+        {
+          "id": "fin-02-disagreement",
+          "answer": "Keep both explanations open. Before recommending constitutional reform or stronger local oversight, establish when the grant could legally proceed and who had the power to move it at each stage.\n\nReconstruct the timeline from the completed application through authorization, release of funds and payment to the recipient. Check the constitutional provision and decision record. Did a required office withhold assent, or did a credible threat of veto cause officials to hold back a ready proposal? Look for dated objections and evidence that clearing them let the grant proceed. A veto power on the books alone explains little.\n\nFor the local account, identify the specific duty, the office responsible and the deadline. Once funds and authority were available, did that office let a missed deadline or breach go uncorrected? Compare similar grants under the same authorization across districts. Prompt payment where supervisors followed up, alongside delays where they ignored breaches, would support this account. Check differences in staffing and application completeness before attributing the gap to enforcement.\n\nIf all districts waited for assent and paid promptly afterward, focus on resolving objections earlier. If clearance came on time and local breaches persisted, assign responsibility for escalating missed deadlines. Both mechanisms may have operated in sequence. Count only the days each actually held up payment, excluding overlapping delays.",
+          "unit_files": [],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "The timeline distinguishes blocked assent from uncorrected local breaches after authority and funds arrive. Dated objections, clearance and district payment dates reveal whether delays end at assent or vary with local follow-up."
+        }
+      ],
+      "core": [
+        {
+          "id": "fin-02-disagreement",
+          "answer": "**Keep both explanations open.** Before seeking an override or funding more inspections, identify the first missed deadline on the path to payment. We lack the jurisdiction, grant terms and dated case file.\n\n**Constitutional veto.** Identify the constitutional provision, the indispensable measure it covers and the official empowered to block it. Check the veto message, legislative journal, override threshold and vote, and any surviving spending authority. If the veto closed the only lawful funding route until an override or replacement took effect, attribute that interval to the veto. Timely authority under an existing appropriation would undermine this account.\n\n**Local enforcement.** Verify who could make each subsequent choice. Check the local executive’s participation agreement, the budget office’s decision to release matching funds and the agency director’s instructions to apply grant conditions. A withheld match could explain the delay independently. If compliance clearance triggers payment, compare inspection assignments, outstanding violations and corrective orders with payment holds. A complete file awaiting a cashier implicates a different office.\n\nCompare an on-time and a delayed locality under the same funding window, rules and similar caseloads. If their timelines diverge at an overdue inspection and clearance unlocks payment, ask the enforcement supervisor to reassign cases. Both causes may operate in sequence.\n\nMethod drawn from *SKILL.md*, “Locate the step at which the result could change,” first bullet and “Show who could have said no after passage.”",
+          "unit_files": [
+            "SKILL.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "The answer follows lawful funding authority through a possible veto and then traces local matching funds and clearance. Surviving appropriations and inspection logs linked to payment holds can distinguish the two delays."
+        }
+      ],
+      "core_references": [
+        {
+          "id": "fin-02-disagreement",
+          "answer": "**Withhold attribution.** The jurisdiction, grant terms and dates are unknown. Start with one eligible applicant’s missed payment deadline. Identify the first decision that prevented timely payment and count any further delay separately.\n\n**Constitutional veto.** Identify the indispensable measure and the constitutional power to block it. For a US federal grant, check the returned bill, presidential veto message and override votes. A regular veto preserves prior law unless two thirds in each chamber override. Check whether existing appropriations still covered this award through the deadline. If the veto blocked the only funding route, pursue revised legislation or an override (Kernell et al., ch. 6, PDF pp. 312–316, 329–331).\n\n**Local enforcement.** Verify who could act. Check the executive’s participation agreement, budget office’s matching-fund release and grant agency’s payment authorization. A missing match could explain delay independently. If funds were available, check whether local supervisors ignored a missed mandatory inspection that held up payment. Compare assignment logs, staffing and complaint follow-up before recommending supervisory intervention (Kernell et al., chs. 3, 8, PDF pp. 158–167, 413–415).\n\nAn on-time payment under identical funding conditions weakens a common veto explanation. Match offices on prior delays, workload and eligibility rules. If only the stalled office missed inspections, prioritize local review (Wood, ch. 5, PDF pp. 144–151).",
+          "unit_files": [
+            "SKILL.md",
+            "government-institutions/method.md",
+            "policy-evaluation/method.md",
+            "references/reference-kernell-logic-of-american-politics.md",
+            "references/reference-boix-stokes-comparative-politics.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "The account traces constitutional power over indispensable funding and the local decisions needed for payment. Existing appropriations and contrasting inspection logs in offices with identical funding can distinguish the explanations."
+        }
+      ]
+    }
+  }
+]

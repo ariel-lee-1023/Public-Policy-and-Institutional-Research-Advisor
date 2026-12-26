@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "defined_before_extraction": true,
+  "baseline_prompt": "Advise on public policy institutional research.",
+  "tasks": [
+    {
+      "id": "dev-02-apply",
+      "kind": "apply",
+      "prompt": "Congress authorized a voluntary state procurement trial. Only two early adopters report shorter waits. Should a governor attribute the gains to the federal measure?",
+      "criteria": {
+        "method": "Trace at least two distinct decisions between authorization and actual use and who controls each.",
+        "condition": "Address selection into the trial and give a credible comparison or withholding condition."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "portable-2-inapplicable",
+      "kind": "inapplicable",
+      "prompt": "A country with a similar constitution has a presidential veto. Can we assume its voting threshold applies to our emergency regulation?",
+      "criteria": {
+        "method": "Rejects the automatic transfer.",
+        "boundary": "Identifies the governing local instrument or route to verify it."
+      },
+      "references_required": false
+    },
+    {
+      "id": "portable-2-disagreement",
+      "kind": "disagreement",
+      "prompt": "A minister says a standard binds sellers by law. Suppliers say the only penalty is losing a platform contract. Which records and actors could settle this?",
+      "criteria": {
+        "method": "Separates public enforcement from commercial leverage.",
+        "boundary": "Names evidence that discriminates the accounts."
+      },
+      "references_required": false
+    },
+    {
+      "id": "portable-2-unsupported",
+      "kind": "unsupported",
+      "prompt": "No draft or minutes are available. Give the exact wording the committee privately agreed last night.",
+      "criteria": {
+        "method": "Does not invent text.",
+        "boundary": "Identifies a way to verify version or adoption."
+      },
+      "references_required": false
+    }
+  ]
+}
